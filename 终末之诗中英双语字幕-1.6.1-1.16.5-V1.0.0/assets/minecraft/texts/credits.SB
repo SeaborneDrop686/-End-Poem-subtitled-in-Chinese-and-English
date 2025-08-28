@@ -1,0 +1,3344 @@
+[
+    {
+        "section": "我的世界（Minecraft）",
+        "titles": [
+            {
+                "title": "我的世界负责人（Head of Minecraft）",
+                "names": [
+                    "Helen Chiang"
+                ]
+            },
+            {
+                "title": "斯德哥尔摩工作室负责人（Head of Stockholm Studio）*",
+                "names": [
+                    "Ulrika Höjgård"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "设计（Design）",
+        "titles": [
+            {
+                "title": "首席创意官（Chief Creative Officers）",
+                "names": [
+                    "Jens Bergensten",
+                    "Saxs Persson"
+                ]
+            },
+            {
+                "title": "游戏总监（Game Directors）",
+                "names": [
+                    "Agnes Larsson",
+                    "Måns Olson"
+                ]
+            },
+            {
+                "title": "创意总监（Creative Director）",
+                "names": [
+                    "Jesse Merriam",
+                    "Magnus Nedfors",
+                    "Torfi Frans Olafsson"
+                ]
+            },
+            {
+                "title": "首席设计总监（Principal Design Director）",
+                "names": [
+                    "Craig Leigh"
+                ]
+            },
+            {
+                "title": "首席设计经理（Principal Design Manager）",
+                "names": [
+                    "Michael Harnisch"
+                ]
+            },
+            {
+                "title": "首席游戏设计师（Lead Game Designers）",
+                "names": [
+                    "Rob Poerschke",
+                    "Robin V Vincent"
+                ]
+            },
+            {
+                "title": "游戏设计师（Game Designers）",
+                "names": [
+                    "Art Usher",
+                    "Brandon Pearce",
+                    "Christian Berg",
+                    "Cole Phillips",
+                    "Cory Scheviak",
+                    "Henrik Kniberg",
+                    "Laura de Llorens Garcia",
+                    "Matthew Gatland",
+                    "Michael Stagnitta",
+                    "Nir Vaknin",
+                    "Steve Enos",
+                    "Tod Pang"
+                ]
+            },
+            {
+                "title": "叙事总监（Narrative Director）",
+                "names": [
+                    "Kevin Grace"
+                ]
+            },
+            {
+                "title": "叙事设计师（Narrative Designer）",
+                "names": [
+                    "Kelsey Howard"
+                ]
+            },
+            {
+                "title": "设计经理（Design Manager）",
+                "names": [
+                    "Rabi Afram"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "编程（Programming）",
+        "titles": [
+            {
+                "title": "首席技术官（Chief Technology Officer）",
+                "names": [
+                    "Michael W Weilbacher",
+                    "Mike Carlson"
+                ]
+            },
+            {
+                "title": "服务与运营工程负责人（Head of Services and Ops Engineering）",
+                "names": [
+                    "Vince Curley"
+                ]
+            },
+            {
+                "title": "游戏工程负责人（Head of Game Engineering）",
+                "names": [
+                    "Åsa Bredin"
+                ]
+            },
+            {
+                "title": "创作者平台工程负责人（Head of Creator Platform Engineering）",
+                "names": [
+                    "Jason Cahill"
+                ]
+            },
+            {
+                "title": "特许经营质量总监（Director of Franchise Quality）",
+                "names": [
+                    "Matthew Ng"
+                ]
+            },
+            {
+                "title": "技术总监（Technical Director）",
+                "names": [
+                    "Christopher Östlund",
+                    "Daniel Johansson",
+                    "Jeff McKune",
+                    "Jifeng Zhang",
+                    "Lawrence M. Sanchez II",
+                    "Michael J. Ott",
+                    "Nathan Adams"
+                ]
+            },
+            {
+                "title": "首席游戏开发者（Lead Game Developers）",
+                "names": [
+                    "Andrew Maher",
+                    "Gary McLaughlin",
+                    "Geoff Ebersol",
+                    "Henning Erlandsen",
+                    "Jakob Ryden",
+                    "James S Yarrow",
+                    "Mason McCuskey",
+                    "Matt Hawley",
+                    "Michael Scott",
+                    "Mikael Hedberg",
+                    "Torbjörn Allard"
+                ]
+            },
+            {
+                "title": "游戏开发者（Game Developers）",
+                "names": [
+                    "Alex Couch (Insight Global, Inc)",
+                    "Adrian Toncean",
+                    "Alex Green (Red Lens Games, Inc)",
+                    "Alexander Östman",
+                    "Alexander Sandor",
+                    "Alexander Torstling",
+                    "Aron Nieminen",
+                    "Bartosz Bok",
+                    "Benny Hellström",
+                    "Billy Sjöberg",
+                    "Bjarni Gudmundsson",
+                    "Brian Threvathan",
+                    "Chad George",
+                    "Cody Centers (Insight Global, Inc)",
+                    "Daniel Brynolf",
+                    "Daniel Lobo",
+                    "David Dalström",
+                    "Erik Broes",
+                    "Ethan A Hall (Collabera)",
+                    "Felix Jones",
+                    "Fredrik Bergstrand",
+                    "Georgii Gavrichev",
+                    "Harald Johansson",
+                    "Isaac Dayton",
+                    "Jacek Wołkowicz",
+                    "James Vanderheiden (Insight Global, Inc)",
+                    "Jimmy Almkvist",
+                    "Johannes Busch",
+                    "Johannes Sundqvist",
+                    "John-Philip Johansson",
+                    "Jon Maiga",
+                    "José Carlos Bellido",
+                    "Joshua Owens (Collabera)",
+                    "Juliana Montes",
+                    "Kristoffer Kobosko",
+                    "Lily Leblanc (Insight Global, Inc)",
+                    "Márcio de Oliveira da Silva",
+                    "Marco Ballabio",
+                    "Mårten Helander",
+                    "Michael Stoyke",
+                    "Nhi Vo",
+                    "Niclas Unnervik",
+                    "Nilay Karaoglu",
+                    "Oscar Åkesson",
+                    "Pavel Grebnev",
+                    "Petr Mrázek",
+                    "Pontus Hammarberg",
+                    "Pouya Ashraf",
+                    "Sean Reilly",
+                    "Stefan Annell",
+                    "Timur Nazarov",
+                    "Virgilio Jr Blones",
+                    "William Harmon (Insight Global, Inc)"
+                ]
+            },
+            {
+                "title": "首席用户界面开发者（Lead UI Developers）",
+                "names": [
+                    "Eric Grimsborn",
+                    "Oleg Kozitsyn",
+                    "Paulo Ragonha"
+                ]
+            },
+            {
+                "title": "用户界面开发者（UI Developers）",
+                "names": [
+                    "Danila Dergachev",
+                    "Fernando Vía Canel",
+                    "Marlon Huber-Smith",
+                    "Oskar Pedersen",
+                    "Rasmus Källqvist",
+                    "Richard Pihlcrantz",
+                    "Vitalii Sych",
+                    "Tim Lindeberg",
+                    "Wenfei Zhu"
+                ]
+            },
+            {
+                "title": "启动器开发者（Launcher Developers）",
+                "names": [
+                    "Matthew Phair",
+                    "Patrick Tobin",
+                    "Andrew Hewitson"
+                ]
+            },
+            {
+                "title": "首席架构师（Lead Architects）",
+                "names": [
+                    "Greg Snook",
+                    "Peter M. Wiest"
+                ]
+            },
+            {
+                "title": "架构师（Architects）",
+                "names": [
+                    "Dom Humphrey",
+                    "Robert Sanchez"
+                ]
+            },
+            {
+                "title": "首席基岩软件开发者（Lead Bedrock Software Developers）",
+                "names": [
+                    "Bill Carlson",
+                    "Bryan Yeo",
+                    "Chad C Meyers",
+                    "Craig Steyn",
+                    "Dan Posluns",
+                    "Fanny P Vadillo Herrera",
+                    "Haronid Moncivais",
+                    "Henry Golding",
+                    "Jamie Fristrom",
+                    "John Copic",
+                    "John Seghers",
+                    "Jonas Keating",
+                    "Mark D. Andersen",
+                    "Mark Grinols",
+                    "Maxime Bouchez",
+                    "Michael D McGrath",
+                    "Nathan Miller",
+                    "Nickolas Graczyk",
+                    "Shane Pierce",
+                    "Steve Robinson",
+                    "Tyler Laing"
+                ]
+            },
+            {
+                "title": "基岩软件开发者（Bedrock Software Developers）",
+                "names": [
+                    "A.J. Fairfield",
+                    "Aaron Woodward",
+                    "Adrian T Orszulak",
+                    "Afeez Olusegun K Bello",
+                    "Alec Chan",
+                    "Alex Troyer",
+                    "Alexander Wilkinson",
+                    "Amy Bernhoft",
+                    "Andrew Chien (Insight Global, Inc)",
+                    "Andy Hill",
+                    "Anna Pearson (Insight Global, Inc)",
+                    "Anthony Cloudy",
+                    "Anthony Young (Insight Global, Inc)",
+                    "Austin Larkin (Insight Global, Inc)",
+                    "Ayannah R Adegeye",
+                    "Chris BeHanna",
+                    "Curtis Michael Eichner",
+                    "Dan Gonyea",
+                    "Dana Zhu",
+                    "Daniel Stevens",
+                    "David Carlton",
+                    "David Cowan",
+                    "David Roberts (Insight Global, Inc)",
+                    "David Westen",
+                    "Declan Hopkins",
+                    "Dimitri Kishmareishvili (CSI Interfusion, Inc)",
+                    "Drew Okenfuss",
+                    "Dylan Ross (Insight Global, Inc)",
+                    "Emily Koykka",
+                    "Eric Johnston",
+                    "Eric Rehmeyer",
+                    "Evelyn Collier (Insight Global, Inc)",
+                    "Garrett Allen",
+                    "Hector Llanos III",
+                    "Hector M Arriaga Pineda",
+                    "Jaafer Sheriff",
+                    "Jake Shirley",
+                    "Jason Orion Burch",
+                    "Jeff Ott",
+                    "Jeison Salazar (Insight Global, Inc)",
+                    "John Countouriotis (Populus Group, LLC)",
+                    "Jonathan R Hoof",
+                    "Joseph Kichline (Insight Global, Inc)",
+                    "Kari C Whiteside",
+                    "Kento Murawski (Insight Global, Inc)",
+                    "Kirby Duncan (Insight Global, Inc)",
+                    "Kristin A Siu",
+                    "Larry Ukaoma",
+                    "Li Yang (Insight Global, Inc)",
+                    "Loren J. Merriman (Kalvi Consulting Service)",
+                    "Lucas Carpenter (Collabera)",
+                    "Lucy Lauzon (Collabera)",
+                    "Matt Staubus",
+                    "Michael Davidson (Insight Global, Inc)",
+                    "Mitchell Lee (Insight Global, Inc)",
+                    "Molly Flemming",
+                    "Nicholas Curtis",
+                    "Paul Schierman",
+                    "Radha Kotamarti",
+                    "Robert Hunt",
+                    "Ryan Seaman (Collabera)",
+                    "Ryan Tyler Rae",
+                    "Taylor A Feddersen",
+                    "Tristan H Schneider",
+                    "Wes Pesetti",
+                    "Will Van Keulen",
+                    "Yash Shroff",
+                    "Ying Guo (TEKsystems, Inc)",
+                    "Zane Hintzman"
+                ]
+            },
+            {
+                "title": "首席网络开发者（Lead Web Developers）",
+                "names": [
+                    "Joel Bergman",
+                    "Mark Jawad"
+                ]
+            },
+            {
+                "title": "领域软件工程师（Realms Software Engineers）",
+                "names": [
+                    "Nicholas John Curtis",
+                    "Roman Timurson (Insight Global, Inc)"
+                ]
+            },
+            {
+                "title": "首席系统工程师（Lead System Engineers）",
+                "names": [
+                    "Robert Sjödahl",
+                    "Pär Axelsson",
+                    "Syrgak Turgumbaev",
+                    "Zhengwu Zhang"
+                ]
+            },
+            {
+                "title": "服务软件工程师（Service Software Engineers）",
+                "names": [
+                    "Alexandre Pretto Nunes",
+                    "Anders Gärdenäs",
+                    "Astrid Rehn",
+                    "Austin Shaythong (Insight Global, Inc)",
+                    "Corey Goodman (Insight Global, Inc)",
+                    "Dan Mauk",
+                    "Emily Black",
+                    "Eric Sjögren",
+                    "Hampus Fristedt",
+                    "Henrik Barratt-Due",
+                    "Jahmai OSullivan",
+                    "John Littlewood",
+                    "Jonas Bergström",
+                    "Kanita Rauniyar",
+                    "Khaleel Harper",
+                    "Maksim Ivanov",
+                    "Mangal Srinivasamurthy",
+                    "Maria Katsourani",
+                    "Martin Pola",
+                    "Matt Shore (Insight Global, Inc)",
+                    "Michael Kranz",
+                    "Mike Swartz",
+                    "Nicholas Burlingame (Insight Global, Inc)",
+                    "Nico Suc",
+                    "Patrick McGannon",
+                    "Petter Gisslen",
+                    "Rick Payne (Insight Global, Inc)",
+                    "Simon Fagerholm",
+                    "Stefan Torstensson",
+                    "Theodor Fleming"
+                ]
+            },
+            {
+                "title": "工程经理（Engineering Managers）",
+                "names": [
+                    "Erik Rahm",
+                    "Erika Renlund",
+                    "Giulio 'Mac' Maistrelli",
+                    "Lie Fujita",
+                    "Martin Almgren"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "音频（Audio）",
+        "titles": [
+            {
+                "title": "音频总监（Audio Director）",
+                "names": [
+                    "Samuel Åberg"
+                ]
+            },
+            {
+                "title": "音效设计师（Sound Designers）",
+                "names": [
+                    "Daniel Rosenfeld",
+                    "Johan Pettersson",
+                    "Kevin Martinez",
+                    "Peter Hont",
+                    "Rostislav Trifonov"
+                ]
+            },
+            {
+                "title": "作曲（Music composed by）",
+                "names": [
+                    "Daniel Rosenfeld",
+                    "Kumi Tanioka",
+                    "Lena Raine"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "视觉艺术（Visual Arts）",
+        "titles": [
+            {
+                "title": "艺术总监（Art Directors）",
+                "names": [
+                    "Andy Zibits",
+                    "Daniel Björkefors",
+                    "Kim Petersen",
+                    "Telemachus Stavropoulos",
+                    "Viktor Blanke"
+                ]
+            },
+            {
+                "title": "首席艺术家（Lead Artists）",
+                "names": [
+                    "Jasper Boerstra",
+                    "Joel Garvin",
+                    "Michael Apolis",
+                    "Michael Ray Neumann",
+                    "Ryan Sand"
+                ]
+            },
+            {
+                "title": "艺术家（Artists）",
+                "names": [
+                    "Aleesa Tana (Randstad)",
+                    "Andrea Sanchez Sepulveda (Randstad)",
+                    "Chi Wong",
+                    "Claire Selvog (Randstad)",
+                    "Dylan Sunkel (Collabera)",
+                    "Erin Caswell (Randstad)",
+                    "Florian Decupper",
+                    "Jacob Lee (Aquent LLC)",
+                    "Jan Cariaga",
+                    "Jei G Ling (Allegis Group Services, Inc)",
+                    "Kailey Hara (Aquent LLC)",
+                    "Kirk Barnett",
+                    "Linus Chan (TEKsystems, Inc)",
+                    "Mariana Salimena",
+                    "Mark Hershberger (Apex Systems, Inc)",
+                    "Patrick A Rodes (Randstad)",
+                    "Peter Sheff",
+                    "Richard Worley",
+                    "Sarah Martino (Insight Global, Inc)"
+                ]
+            },
+            {
+                "title": "3D艺术家（3D Artists）",
+                "names": [
+                    "Brendan Sullivan",
+                    "Christian Nordgren"
+                ]
+            },
+            {
+                "title": "平面艺术家（Graphic Artists）",
+                "names": [
+                    "Mattis Grahm"
+                ]
+            },
+            {
+                "title": "平面设计师（Graphic Designers）",
+                "names": [
+                    "Adrian Leon (TEKsystems, Inc)",
+                    "Dalila Copeland (Randstad)",
+                    "Javier Rodriguez (Insight Global, Inc)"
+                ]
+            },
+            {
+                "title": "动态图形设计师（Motion Graphics Designers）",
+                "names": [
+                    "Brandon Korvas (Ten Gun Design, Inc)",
+                    "Lauren Kohler (TEKsystems, Inc)",
+                    "Rudy Solidarios (Randstad)"
+                ]
+            },
+            {
+                "title": "动画师（Animator）",
+                "names": [
+                    "Patrick Rodes (Randstad)"
+                ]
+            },
+            {
+                "title": "艺术经理（Art Manager）",
+                "names": [
+                    "Samir Belarbi"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "制作（Production）",
+        "titles": [
+            {
+                "title": "创作者平台负责人（Head of Creator Platform）",
+                "names": [
+                    "Deanna Hearns"
+                ]
+            },
+            {
+                "title": "游戏制作负责人（Head of Game Production）",
+                "names": [
+                    "John Thornton"
+                ]
+            },
+            {
+                "title": "我的世界中国负责人（Head of Minecraft China）",
+                "names": [
+                    "Travis Howland"
+                ]
+            },
+            {
+                "title": "商业工程负责人（Head of Business Engineering）",
+                "names": [
+                    "Ryan B Cooper"
+                ]
+            },
+            {
+                "title": "游戏负责人（Head of Games）",
+                "names": [
+                    "Sara Jansson Bach"
+                ]
+            },
+            {
+                "title": "创作者市场负责人（Head of Creator Marketplace）",
+                "names": [
+                    "Aaron J Buckley"
+                ]
+            },
+            {
+                "title": "我的世界教育负责人（Head of Minecraft Education）",
+                "names": [
+                    "Allison Matthews"
+                ]
+            },
+            {
+                "title": "Minecraft.net总监（Director of Minecraft.net）",
+                "names": [
+                    "Saher M Hirji"
+                ]
+            },
+            {
+                "title": "执行制片人（Executive Producers）",
+                "names": [
+                    "Anita Sujarit",
+                    "David Nisshagen",
+                    "Dennis Ries",
+                    "Fredrik Telenius",
+                    "Ingela Garneij",
+                    "Jessica Zahn",
+                    "Kayla Kinnunen",
+                    "Mike Ammerlaan",
+                    "Roger Carpenter"
+                ]
+            },
+            {
+                "title": "制作经理（Production Managers）",
+                "names": [
+                    "Gama Aguilar-Gamez",
+                    "Klas Hammarström",
+                    "Kyle Lawton",
+                    "Melinda Knight",
+                    "Michael McManus"
+                ]
+            },
+            {
+                "title": "制片人（Producers）",
+                "names": [
+                    "Aaron Culbreth (Insight Global, Inc)",
+                    "Adrian Östergård",
+                    "Andrea Lam",
+                    "Anna Lundgren",
+                    "Anna Zakipour",
+                    "Annica Strand",
+                    "Ann-Kristin Adwent",
+                    "Best Liang",
+                    "Carlos Naranjo",
+                    "Carrie Doring",
+                    "Caylin Kaunas (Randstad)",
+                    "Chris Massena (Insight Global, Inc)",
+                    "Damian Finn (Lionbridge)",
+                    "Daniel Stewart",
+                    "David Siegel",
+                    "Diana Lind (Insight Global, Inc)",
+                    "DJ Stiner",
+                    "Dom Arcamone",
+                    "Graham Logan (Randstad)",
+                    "Hai Shi",
+                    "Halishia Chugani",
+                    "Hedwig Andra Laza",
+                    "Jewel Chukwufumn, Ifeguni",
+                    "John Garcia (Collabera)",
+                    "Kara Kono",
+                    "Kasia Swica",
+                    "Katie Ellison",
+                    "Kelly Henckel",
+                    "Kristina M. Ashment",
+                    "Lisa Bryer",
+                    "Luis Qiang Liu",
+                    "Madeline E Psenka",
+                    "Marc Watson",
+                    "Marcus Bodin",
+                    "Markus Waltré",
+                    "Micah Myerscough",
+                    "Micky Yamaguchi",
+                    "Nathan K Rose",
+                    "Nicole Alers",
+                    "Nikoo Jorjani",
+                    "Riccardo Lenzi",
+                    "Riley Manns Insight Global, Inc)",
+                    "Sebastian Falk",
+                    "Stephen A Scott",
+                    "Tia Marie Dalupan-Wong",
+                    "Todd Baldwin",
+                    "William Cooper"
+                ]
+            },
+            {
+                "title": "组织教练（Organizational Coaches）",
+                "names": [
+                    "Martin Bloomstine",
+                    "Rasmus Noah Hansen",
+                    "Shah Rahman",
+                    "Yassal Sundman"
+                ]
+            },
+            {
+                "title": "发布管理负责人（Release Management Lead）",
+                "names": [
+                    "David Fries"
+                ]
+            },
+            {
+                "title": "发布经理（Release Managers）",
+                "names": [
+                    "Andrew Pritchard",
+                    "Josh Mulanax",
+                    "Joshua Bullard"
+                ]
+            },
+            {
+                "title": "质量保证（Quality Assurance）",
+                "names": [
+                    "Kristian Grimberg",
+                    "Matthew Dryden",
+                    "Olle Personne",
+                    "Paul Coada",
+                    "Thommy Siverman",
+                    "Zackarias Gustavsson"
+                ]
+            },
+            {
+                "title": "技术写作（Technical Writers）",
+                "names": [
+                    "Joshua Jones (Insight Global, Inc)"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "品牌创意（Brand Creative）",
+        "titles": [
+            {
+                "title": "创意总监（Creative Director）",
+                "names": [
+                    "Markus Toivonen"
+                ]
+            },
+            {
+                "title": "创意制作负责人（Head of Creative Production）",
+                "names": [
+                    "Isabella Arningsmark"
+                ]
+            },
+            {
+                "title": "首席制片人（Lead Producers）",
+                "names": [
+                    "Christine Platon",
+                    "Milo Bengtsson",
+                    "Sarah Carton"
+                ]
+            },
+            {
+                "title": "制片人（Producers）",
+                "names": [
+                    "Adele Major",
+                    "Charlotte Angantyr",
+                    "Ellen Karlsten",
+                    "Hampus Nilsson",
+                    "Isabella Balk",
+                    "Johan Kvarnemo",
+                    "Josefin Olsson",
+                    "Lisa Kempe",
+                    "Nicolette Suraga",
+                    "Renee Wikander",
+                    "Sloane Delancer",
+                    "Tilde Westrup",
+                    "Tim Mardell"
+                ]
+            },
+            {
+                "title": "创意负责人（Creative Leads）",
+                "names": [
+                    "Martin Johansson",
+                    "Antti Meriluoto"
+                ]
+            },
+            {
+                "title": "艺术总监（Art Directors）",
+                "names": [
+                    "Johan Aronsson",
+                    "Julian Kerr",
+                    "Ninni Landin",
+                    "Seung Sung"
+                ]
+            },
+            {
+                "title": "艺术负责人（Art Lead）",
+                "names": [
+                    "Amanda Ström"
+                ]
+            },
+            {
+                "title": "艺术家（Artists）",
+                "names": [
+                    "Morten Rasmussen",
+                    "Markus Frost"
+                ]
+            },
+            {
+                "title": "平面设计师（Graphic Designer）",
+                "names": [
+                    "Afshin 'Affe' Piran"
+                ]
+            },
+            {
+                "title": "3D艺术家/动态图形设计师（3D Artist / Motion Graphic Designer）",
+                "names": [
+                    "Jesper Hallin"
+                ]
+            },
+            {
+                "title": "游戏捕捉艺术家（Gameplay Capture Artist）",
+                "names": [
+                    "Husein Kurbegovic"
+                ]
+            },
+            {
+                "title": "产品设计师（Product Designers）",
+                "names": [
+                    "Adrian Ward",
+                    "Débora Martins",
+                    "Filip Thoms",
+                    "Sherin Kwan"
+                ]
+            },
+            {
+                "title": "出版编辑（Publishing Editor）",
+                "names": [
+                    "Alex Wiltshire"
+                ]
+            },
+            {
+                "title": "创意传播总监（Director of Creative Communications）",
+                "names": [
+                    "Owen Jones"
+                ]
+            },
+            {
+                "title": "社交媒体经理（Social Media Managers）",
+                "names": [
+                    "Julian Tunru",
+                    "Ross Keatley"
+                ]
+            },
+            {
+                "title": "创意作家（Creative Writers）",
+                "names": [
+                    "Cristina Anderca",
+                    "Per Landin",
+                    "Sofia Dankis",
+                    "Sophie Austin"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "传播（Communications）",
+        "titles": [
+            {
+                "title": "首席讲述者（Chief Storyteller）",
+                "names": [
+                    "Lydia Winters"
+                ]
+            },
+            {
+                "title": "高级媒体制片人（Senior Media Producers）",
+                "names": [
+                    "Carina Petersson"
+                ]
+            },
+            {
+                "title": "制片人（Producers）",
+                "names": [
+                    "Sofia Orrheim"
+                ]
+            },
+            {
+                "title": "传播总监（Director of Communications）",
+                "names": [
+                    "Regan O'Leary"
+                ]
+            },
+            {
+                "title": "社交媒体经理（Social Media Managers）",
+                "names": [
+                    "Alex Fleck (Adecco)",
+                    "David Ramos (Collabera)"
+                ]
+            },
+            {
+                "title": "传播经理（Communication Managers）",
+                "names": [
+                    "Holly Amber Smith",
+                    "Rebecca Gordius"
+                ]
+            },
+            {
+                "title": "Assembly Media, Inc",
+                "names": [
+                    "Adam Pannel",
+                    "Erin Dwyer",
+                    "Tory Edelman",
+                    "Vanessa Mora",
+                    "Wesley Gore"
+                ]
+            },
+            {
+                "title": "高级社交媒体负责人（Sr. Social Media Lead）",
+                "names": [
+                    "Sara Reiner"
+                ]
+            },
+            {
+                "title": "网页设计（Web Design）",
+                "names": [
+                    "Paul Madlon (Ten Gun Design, Inc)"
+                ]
+            },
+            {
+                "title": "网页内容经理（Web Content Manager）",
+                "names": [
+                    "Joe Corrigan (Ten Gun Design, Inc)"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "用户体验（User Experience）",
+        "titles": [
+            {
+                "title": "用户体验设计总监（User Experience Design Director）",
+                "names": [
+                    "Anna Wendelin"
+                ]
+            },
+            {
+                "title": "用户体验设计师（User Experience Designers）",
+                "names": [
+                    "Jin Shin",
+                    "Jonathan Paton Gallina",
+                    "Josefine Lindqvist",
+                    "Lucas Morales Sousa",
+                    "Tom Keen (TEKsystems, Inc)",
+                    "Unn Swanström",
+                    "William Hollowell"
+                ]
+            },
+            {
+                "title": "用户体验作家（User Experience Writer）",
+                "names": [
+                    "Juan Buis"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "运营（Operations）",
+        "titles": [
+            {
+                "title": "特许经营首席运营官（Franchise Chief Operations Officer）",
+                "names": [
+                    "Annie Chenn"
+                ]
+            },
+            {
+                "title": "斯德哥尔摩运营负责人（Head of Stockholm Operations）",
+                "names": [
+                    "Sheila Ho"
+                ]
+            },
+            {
+                "title": "执行战略顾问（Executive Strategic Advisor）",
+                "names": [
+                    "Jonas Mårtensson"
+                ]
+            },
+            {
+                "title": "特许经营运营负责人（Head of Franchise Operations）",
+                "names": [
+                    "Josh Bliggenstorffer"
+                ]
+            },
+            {
+                "title": "首席幕僚（Chief of Staff）",
+                "names": [
+                    "Amy Stillion"
+                ]
+            },
+            {
+                "title": "人力资源总监（HR Directors）",
+                "names": [
+                    "David Hill",
+                    "Maja Samuelsson"
+                ]
+            },
+            {
+                "title": "高级人力资源业务伙伴（Sr HR Business Partners）",
+                "names": [
+                    "Maja Samuelsson",
+                    "Nia Parker"
+                ]
+            },
+            {
+                "title": "人力资源（Human Resources）",
+                "names": [
+                    "Aleksandra Zajac",
+                    "Aron Glauser",
+                    "David Hill",
+                    "Hanan Naamneh",
+                    "Ida Utterström",
+                    "Jenny Ahnell",
+                    "Ludwig Moberg Edenbäck",
+                    "Maria Sjöman",
+                    "Simon Taylor",
+                    "Sofia Andersson",
+                    "Ulrika Karlsson",
+                    "Veronica Camaj Ericson"
+                ]
+            },
+            {
+                "title": "办公室经理（Office Manager）",
+                "names": [
+                    "Siri Hoel"
+                ]
+            },
+            {
+                "title": "办公室协调员（Office Coordinators）",
+                "names": [
+                    "Joël Älveroth"
+                ]
+            },
+            {
+                "title": "执行商务管理员（Executive Business Administrators）",
+                "names": [
+                    "Erin Decker",
+                    "Lisa Liu",
+                    "Rachel Cox",
+                    "Theresa Chin"
+                ]
+            },
+            {
+                "title": "前台（Front of House）",
+                "names": [
+                    "Eliza Lancelot",
+                    "Felicia Björn Nordling"
+                ]
+            },
+            {
+                "title": "IT经理（IT Managers）",
+                "names": [
+                    "Cesar Sima Falck",
+                    "Jason Perry Minard"
+                ]
+            },
+            {
+                "title": "IT（IT）",
+                "names": [
+                    "Adam MacDowall",
+                    "Anton \"Mr\" Wu",
+                    "Elin Törnefall",
+                    "Evelina Rollfelt",
+                    "Shoaib Hosseini",
+                    "Shoghi Cervantes Pueyo",
+                    "Yaser Mosavi"
+                ]
+            },
+            {
+                "title": "运营经理（Operations Manager）",
+                "names": [
+                    "Kaya Hatcher"
+                ]
+            },
+            {
+                "title": "内部沟通经理（Internal Communications Manager）",
+                "names": [
+                    "Matt Martin"
+                ]
+            },
+            {
+                "title": "首席自动化支持（Lead Automation Support）",
+                "names": [
+                    "Matthew C. Moreno"
+                ]
+            },
+            {
+                "title": "自动化支持（Automation Support）",
+                "names": [
+                    "Chris Ilson (Collabera)",
+                    "Corey Smith (Insight Global, Inc)",
+                    "Gregory D Searing (WaferWire Cloud Technologies)",
+                    "Johnny Cocks (Collabera)",
+                    "Jordan Crockett (TEKsystems, Inc)"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "数据与分析（Data and Analytics）",
+        "titles": [
+            {
+                "title": "数据科学与分析负责人（Head of Data Science and Analytics）",
+                "names": [
+                    "Francisco Rius"
+                ]
+            },
+            {
+                "title": "数据科学负责人（Data Science Lead）",
+                "names": [
+                    "Abby Gaddis"
+                ]
+            },
+            {
+                "title": "数据工程负责人（Data Engineering Lead）",
+                "names": [
+                    "Bill Chism"
+                ]
+            },
+            {
+                "title": "数据与分析负责人（Data and Analytics Lead）",
+                "names": [
+                    "Natalie Selin"
+                ]
+            },
+            {
+                "title": "分析环境经理（Analytics Environment Manager）",
+                "names": [
+                    "Troy Henke"
+                ]
+            },
+            {
+                "title": "数据科学（Data Science）",
+                "names": [
+                    "Aaron Johnson",
+                    "Bhrigu Shree",
+                    "Conor Maguire (KellyMitchell Group, Inc)",
+                    "Daniel Camarena (KellyMitchell Group, Inc)",
+                    "Dusanka Poljak (Design Laboratory, Inc)",
+                    "Grant Jenkins",
+                    "Jake Kelly",
+                    "Jonathan Lau (KellyMitchell Group, Inc)",
+                    "Matthew Skirvin",
+                    "Max Davidson",
+                    "Swathi Sivadas",
+                    "Tong Shen (KellyMitchell Group, Inc)"
+                ]
+            },
+            {
+                "title": "数据工程（Data Engineering）",
+                "names": [
+                    "Addy Deodikar (Design Laboratory, Inc)",
+                    "Bill Klees",
+                    "Dhiraj Nilange",
+                    "Patrick Worthey",
+                    "Sachin Dekate (Design Laboratory, Inc)",
+                    "Smitha Menon",
+                    "Timothy Olojede"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "用户研究（User Research）",
+        "titles": [
+            {
+                "title": "用户研究工作室负责人（User Research Studio Lead）",
+                "names": [
+                    "Jerome Hagen"
+                ]
+            },
+            {
+                "title": "用户研究员（User Researcher）",
+                "names": [
+                    "Melissa Boone",
+                    "Olga Zielinska",
+                    "Pablo Morales"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "商业与许可（Business & Licensing）",
+        "titles": [
+            {
+                "title": "特许经营业务与增长负责人（Head of Franchise Business & Growth）",
+                "names": [
+                    "Scott Dell'Osso"
+                ]
+            },
+            {
+                "title": "特许经营发展负责人（Head of Franchise Development）",
+                "names": [
+                    "Kayleen Walters"
+                ]
+            },
+            {
+                "title": "社会影响与合作伙伴关系负责人（Head of Social Impact & Partnerships）",
+                "names": [
+                    "Ada Duan"
+                ]
+            },
+            {
+                "title": "首席媒体官（Chief Media Officer）",
+                "names": [
+                    "Vu Bui"
+                ]
+            },
+            {
+                "title": "商业发展总监（Directors of Business Development）",
+                "names": [
+                    "Bob Brennecke",
+                    "Federico San Martin",
+                    "Jeremy Snook",
+                    "Justin Edwards",
+                    "Patrick Geuder"
+                ]
+            },
+            {
+                "title": "商业管理总监（Directors of Business Management）",
+                "names": [
+                    "Amy Zou",
+                    "Michelle Hua"
+                ]
+            },
+            {
+                "title": "业务经理（Business Managers）",
+                "names": [
+                    "Adam Lemcio",
+                    "Alina Skripnik",
+                    "Ani Grey",
+                    "Bill Lindell",
+                    "Catherine Hendrix",
+                    "Daniel Beasley",
+                    "David K Lau",
+                    "Dev Hazarika",
+                    "Ellen Hahm",
+                    "Eric Taylor",
+                    "Eve Vashkus",
+                    "Julie Olden",
+                    "Laylah Stanley Si Bulman",
+                    "Leslie Tullis",
+                    "Maru Zamora",
+                    "Morgan Farrar (Apex Systems, Inc)",
+                    "Nedra Wilson",
+                    "Nichole Green",
+                    "Stephanie Louie",
+                    "Tess N Opincarne (Amaxra)",
+                    "Wendy Gorton"
+                ]
+            },
+            {
+                "title": "商业发展经理（Business Development Managers）",
+                "names": [
+                    "Christy Weckner",
+                    "Eileen Lee",
+                    "Inga Chamberlain",
+                    "Rebecca A Miller"
+                ]
+            },
+            {
+                "title": "品牌保障经理（Brand Assurance Managers）",
+                "names": [
+                    "Celene Tolentino (Harvey Nash)",
+                    "Dana Mack (Harvey Nash)",
+                    "Stephanie Nannariello (Harvey Nash)"
+                ]
+            },
+            {
+                "title": "商业分析师（Business Analyst）",
+                "names": [
+                    "Keiko Ramer (Apex Systems, Inc)",
+                    "Kristin Grein"
+                ]
+            },
+            {
+                "title": "日本国家经理（Japan Country Manager）",
+                "names": [
+                    "Yutaka Noma"
+                ]
+            },
+            {
+                "title": "合作伙伴管理总监（Director of Partner Management）",
+                "names": [
+                    "Todd Stevens"
+                ]
+            },
+            {
+                "title": "合作伙伴项目经理（Partner Program Manager）",
+                "names": [
+                    "Quinn Richter"
+                ]
+            },
+            {
+                "title": "内容协调员（Content Coordinator）",
+                "names": [
+                    "Oskar Thysell",
+                    "Niclas Fredriksson"
+                ]
+            },
+            {
+                "title": "项目经理（Program Managers）",
+                "names": [
+                    "Bryan G. Bonham",
+                    "Christopher Dauchot (Insight Global, Inc)",
+                    "Emily Carlson",
+                    "Georgia Marra",
+                    "Gregory Walls (Excell)",
+                    "Helene Brown",
+                    "John C. Mercil (CompuCom Systems, Inc)",
+                    "Joshua Ayala (Insight Global, Inc)",
+                    "Kaiwen Li (Populus Group, LLC)",
+                    "Liz Leo",
+                    "Morgan Farrar (Apex Systems, Inc)",
+                    "Natalie Haggin (Simplicity Consulting, Inc)",
+                    "Steven Hosey (Simplicity Consulting, Inc)",
+                    "Susie Tinker",
+                    "Vince-Davis Espino (Insight Global, Inc)"
+                ]
+            },
+            {
+                "title": "工作室合规负责人（Studio Compliance Lead）",
+                "names": [
+                    "Eric Odell-Hein"
+                ]
+            },
+            {
+                "title": "工作室合规分析师（Studio Compliance Analyst）",
+                "names": [
+                    "Justin Ray (Design Laboratory, Inc)"
+                ]
+            },
+            {
+                "title": "知识产权执行负责人（Intellectual Property Enforcement Lead）",
+                "names": [
+                    "Gaylon Blank"
+                ]
+            },
+            {
+                "title": "类别经理（Category Managers）",
+                "names": [
+                    "Audrey Searcy",
+                    "Emily Clock",
+                    "Hanna Willis",
+                    "Shabnam Elmi"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "玩家运营（Player Operations）",
+        "titles": [
+            {
+                "title": "玩家支持总监（Director of Player Support）",
+                "names": [
+                    "Anne Quaranta"
+                ]
+            },
+            {
+                "title": "社区总监（Director of Community）",
+                "names": [
+                    "Nea Aime Rollan"
+                ]
+            },
+            {
+                "title": "社区经理（Community Managers）",
+                "names": [
+                    "Cameron Thomas",
+                    "Jay Wells",
+                    "Joel Sasaki",
+                    "Kristina Horner",
+                    "Lindsey Schaal (Apex Systems, Inc)",
+                    "Matt Gartzke",
+                    "Trella Rath (Corestaff)"
+                ]
+            },
+            {
+                "title": "客户支持项目经理（Customer Support Program Manager）",
+                "names": [
+                    "Jon-Eric L. Swigart (Collabera)"
+                ]
+            },
+            {
+                "title": "客户支持负责人（Customer Support Lead）",
+                "names": [
+                    "Jen Pedersen",
+                    "Justin Putnam (TEKsystems, Inc)"
+                ]
+            },
+            {
+                "title": "客户支持（Customer Support）",
+                "names": [
+                    "Andrew Lee (Apex Systems, Inc)"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "市场营销（Marketing）",
+        "titles": [
+            {
+                "title": "市场营销负责人（Head of Marketing）",
+                "names": [
+                    "Jessica Freeman"
+                ]
+            },
+            {
+                "title": "市场营销总监（Marketing Directors）",
+                "names": [
+                    "Fergus Lynch",
+                    "Jeanie DuMont"
+                ]
+            },
+            {
+                "title": "市场营销经理（Marketing Managers）",
+                "names": [
+                    "Anton Maslennikov",
+                    "Ashley Davidson (Simplicity Consulting, Inc)",
+                    "Egil G. Gloersen",
+                    "Gabi Ibarra (Simplicity Consulting, Inc)",
+                    "Gaylord Escalona",
+                    "Jaime Limon",
+                    "Jeff Rivait",
+                    "Katie Penza",
+                    "Lindsay Auten (Simplicity Consulting, Inc)",
+                    "Melissa Jenkins (Ten Gun Design, Inc)",
+                    "Nathaniel Wipfler",
+                    "Nick Ketter",
+                    "Sara Cornish"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "法律（Legal）",
+        "titles": [
+            {
+                "title": "法律负责人（Head of Legal）",
+                "names": [
+                    "Nick Morgan"
+                ]
+            },
+            {
+                "title": "法律顾问（Legal Counsel）",
+                "names": [
+                    "Kari Annand (Snodgrass Annand)",
+                    "Maya Yamazaki (Davis Wright Tremaine)",
+                    "Tim Han",
+                    "Tricia Geyer"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "财务（Finance）",
+        "titles": [
+            {
+                "title": "财务总监（Finance Director）",
+                "names": [
+                    "Marina Kostesic"
+                ]
+            },
+            {
+                "title": "财务经理（Finance Manager）",
+                "names": [
+                    "Evan Dowdell",
+                    "Katarina Norlander"
+                ]
+            },
+            {
+                "title": "高级财务会计（Senior Financial Accountant）",
+                "names": [
+                    "Josefina Axelsson"
+                ]
+            },
+            {
+                "title": "财务会计（Financial Accountant）",
+                "names": [
+                    "Jelena Pejic"
+                ]
+            },
+            {
+                "title": "财务顾问（Financial Consultant）",
+                "names": [
+                    "Stefan Lyrmark"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "工作室质量团队 - 微软（Studios Quality Team - Microsoft）",
+        "titles": [
+            {
+                "title": "质量总监（Director of Quality）",
+                "names": [
+                    "Jimmy Bischoff"
+                ]
+            },
+            {
+                "title": "工作室质量经理（Studios Quality Manager）",
+                "names": [
+                    "Tyler Moeller"
+                ]
+            },
+            {
+                "title": "质量负责人（Quality Leads）",
+                "names": [
+                    "Craig Marshall",
+                    "Dan Pipinich",
+                    "Hakim Ronaque",
+                    "Michael McCormack",
+                    "Rich Levy"
+                ]
+            },
+            {
+                "title": "质量工程师（Quality Engineers）",
+                "names": [
+                    "Herve Iradukunda",
+                    "Joe Whitman",
+                    "Mark McAllister",
+                    "Mimi Guarino",
+                    "Ryan Mayes"
+                ]
+            },
+            {
+                "title": "质量数据分析与工程（Quality Data Analysis & Engineering）",
+                "names": [
+                    "Chelsi Hohnbaum",
+                    "Christian Koguchi",
+                    "Lisa Porter"
+                ]
+            },
+            {
+                "title": "软件工程师（Software Engineers）",
+                "names": [
+                    "Jay Baxter",
+                    "Aaron Amlag",
+                    "Moodie Ghaddar",
+                    "Scott Lindberg"
+                ]
+            },
+            {
+                "title": "质量分析师（Quality Analysts）",
+                "names": [
+                    "Agata Marciniak",
+                    "Aidan Bower",
+                    "Dalrek Davis",
+                    "Erik Davis",
+                    "Melissa Moorehead",
+                    "Mike Su",
+                    "Tom Brisbane",
+                    "Tom French"
+                ]
+            },
+            {
+                "title": "特别感谢（Special Thanks）",
+                "names": [
+                    "Alex Luschen – 执行商务管理员（Executive Business Administrator）",
+                    "Allen Horton – 技术与基础设施（Technology and Infrastructure）",
+                    "Andrew Franklin – 外包经理（Outsourcing Manager）",
+                    "Dante Carrasco – 商务经理（Business Manager）",
+                    "David Boker – XGS业务运营总监（Director XGS Business Operations）",
+                    "James Fry – 质量经理，工作室质量英国（Quality Manager, Studios Quality UK）",
+                    "Jonny Stacey – 数据工程，工作室质量英国（Data Engineering, Studios Quality UK）",
+                    "Kenna Gillooly – 执行商务管理员（Executive Business Administrator）",
+                    "Zoe Harrop – 工作室质量英国高级商务协调员（Senior Business Coordinator, Studios Quality UK）"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "工作室质量团队 - 美国团队（Studios Quality Team - US Teams）",
+        "titles": [
+            {
+                "title": "测试经理（Test Manager）",
+                "names": [
+                    "Tom Dieterich (Experis) - 测试经理，坦佩（Test Manager, Tempe）"
+                ]
+            },
+            {
+                "title": "软件测试工程负责人（Software Test Engineering Leads）",
+                "names": [
+                    "Barry Doyle (Insight Global, Inc)",
+                    "Maria Berube (Experis)"
+                ]
+            },
+            {
+                "title": "软件测试工程师（Software Test Engineers）",
+                "names": [
+                    "Antoine Brown (Experis)",
+                    "Adam DuBois (Experis)",
+                    "Benjamin Sousa (Experis)",
+                    "Brian Lareau (Experis)",
+                    "Brooke Chapman (Experis)",
+                    "Eric Saxon (Experis)",
+                    "James Lawrence (Experis)",
+                    "Jessica Armstrong (Experis)",
+                    "Kaitlyn Grace (Experis)",
+                    "Kevin Gittens (Experis)",
+                    "Michelle Elbert (Experis)",
+                    "Norah Hogoboom (Insight Global, Inc)",
+                    "Robert Bergeron (Experis)",
+                    "Robert Cleveland (Experis)",
+                    "Traci Jenkins (Experis)"
+                ]
+            },
+            {
+                "title": "测试助理（Test Associates）",
+                "names": [
+                    "Austin Keeling (Experis)",
+                    "Chris Youngs (Experis)",
+                    "Jacob Childers (Experis)",
+                    "Jared Arbaugh (Experis)",
+                    "Jocylyn Engstrom (Experis)",
+                    "Jonathon Ervin (Experis)",
+                    "Justin Smick (Experis)",
+                    "Marvin Melitante (Experis)",
+                    "Ryan Atwater (Experis)",
+                    "Ryan Weant (Experis)",
+                    "Tori Gasca (Experis)"
+                ]
+            },
+            {
+                "title": "特别感谢（Special Thanks）",
+                "names": [
+                    "Aaron Brindell (Experis)",
+                    "Aaron Ingram (Experis)",
+                    "Ben Farley (Experis) – 测试经理，坦佩（Test Manager, Tempe）",
+                    "Brian Canning (Experis) – 测试经理，坦佩（Test Manager, Tempe）",
+                    "Carol Stearns (Experis)",
+                    "Erica Davis (Experis)",
+                    "Frank Criscione (Experis)",
+                    "Gavin Kennedy (Experis)",
+                    "Jay Piette (Experis) – 测试经理，坦佩（Test Manager, Tempe）",
+                    "Jeffrey Guyton (Insight Global, Inc) – 客户经理（Account Manager）",
+                    "Julie Loucks (Experis)",
+                    "Lucas Rathburn (Experis)",
+                    "Mark Medlock (Experis)",
+                    "Paul Gradwohl (Experis)",
+                    "Theresa Pudenz (Experis)",
+                    "Thomas Hanson (Experis)",
+                    "Zachary Bohnenkamp (Experis) – 项目经理（Program Manager）"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "特别感谢（Special Thanks）",
+        "titles": [
+            {
+                "title": "",
+                "names": [
+                    "4J Studios",
+                    "Albert Pastore - 音乐与人才业务发展总监（Director of Business Development, Music and Talent）",
+                    "Dan Roque – 生物开发者（Creature Developer）",
+                    "Gideon Driver (Zen3 Infosolutions America, Inc)",
+                    "John 'DrZhark' Olarte - 生物开发者（Creature Developer）",
+                    "Julian Gough - 作家（Writer）",
+                    "Kent Christian Jensen – 生物开发者（Creature Developer）",
+                    "Reza Elghazi - 开发者账户经理（Developer Account Manager）",
+                    "Stephanie Golden (Insight Global, Inc) – 客户经理（Account Manager）",
+                    "PlayFab团队（The PlayFab Team）",
+                    "Xbox Live团队（The Xbox Live Team）",
+                    "Vishnu Nalagangula (Zen3 Infosolutions America, Inc)"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "开发合作伙伴：Lionbridge质量 - 波兰团队（Development Partner: Lionbridge Quality - Poland Team）",
+        "titles": [
+            {
+                "title": "测试总监（Test Director）",
+                "names": [
+                    "Michał Błoński (Lionbridge)"
+                ]
+            },
+            {
+                "title": "高级全球测试经理（Senior Global Test Manager）",
+                "names": [
+                    "Grzegorz Kohorewicz (Lionbridge)"
+                ]
+            },
+            {
+                "title": "高级测试经理（Senior Test Manager）",
+                "names": [
+                    "Mateusz Kałuża (Lionbridge)"
+                ]
+            },
+            {
+                "title": "测试负责人（Test Leads）",
+                "names": [
+                    "Beata Jastrzębska (Lionbridge)"
+                ]
+            },
+            {
+                "title": "团队负责人（Team Leads）",
+                "names": [
+                    "Kamil Kostrzewa (Lionbridge)",
+                    "Michał Sławek (Lionbridge)",
+                    "Sebastian Polanica (Lionbridge)",
+                    "Wojciech Kujawa (Lionbridge)",
+                    "Tomasz Bokotko (Lionbridge)"
+                ]
+            },
+            {
+                "title": "合规负责人（Compliance Leads）",
+                "names": [
+                    "Łukasz Mikusek (Lionbridge)"
+                ]
+            },
+            {
+                "title": "软件测试工程师（Software Test Engineers）",
+                "names": [
+                    "Adam Rączkowski (Lionbridge)",
+                    "Iwona Cieśla (Lionbridge)",
+                    "Jakub Kwiatkowski (Lionbridge)",
+                    "Jarosław Żebrowski (Lionbridge)",
+                    "Karim Zemirli (Lionbridge)",
+                    "Katarzyna Moskalewicz (Lionbridge)",
+                    "Kinga Izdebska (Lionbridge)",
+                    "Łukasz Jankowski (Lionbridge)",
+                    "Maciej Łajszczak (Lionbridge)",
+                    "Marcin Rosłon (Lionbridge)",
+                    "Marcin Słoniewski (Lionbridge)",
+                    "Mariusz Gil (Lionbridge)",
+                    "Mariusz Podgórski (Lionbridge)",
+                    "Mateusz Janiszewski (Lionbridge)",
+                    "Michał Cieślak (Lionbridge)",
+                    "Patryk Telus (Lionbridge)",
+                    "Paulina Pałdyna (Lionbrige)",
+                    "Piotr Gruszczyński (Lionbridge)",
+                    "Piotr Jasiński (Lionbridge)",
+                    "Zofia Lenarczyk (Lionbridge)"
+                ]
+            },
+            {
+                "title": "合规软件测试工程师（Compliance Software Test Engineers）",
+                "names": [
+                    "Adam Ronowski (Lionbridge)",
+                    "Maciej Rodak (Lionbridge)",
+                    "Piotr Orłowski (Lionbridge)",
+                    "Szymon Okoń (Lionbridge)",
+                    "Witold Januszewski-Skup (Lionbridge)"
+                ]
+            },
+            {
+                "title": "测试助理（Test Associates）",
+                "names": [
+                    "Adam Krasieńko (Lionbridge)",
+                    "Adam Sołtanowski (Lionbridge)",
+                    "Adam Zawadzki (Lionbridge)",
+                    "Adrian Jakóbczak (Lionbridge)",
+                    "Agnieszka Sobieszuk (Lionbridge)",
+                    "Albert Wujkowski (Lionbridge)",
+                    "Aleksander Aussenberg (Lionbridge)",
+                    "Aleksandra Traczyk (Lionbridge)",
+                    "Anna Kacprzak (Lionbridge)",
+                    "Antoni Gazecki (Lionbridge)",
+                    "Antoni Wiatrowski (Lionbridge)",
+                    "Arek Czarnecki (Lionbridge)",
+                    "Arkadiusz Grzanka (Lionbridge)",
+                    "Bartłomiej Kowalik (Lionbridge)",
+                    "Bartłomiej Krupiński (Lionbridge)",
+                    "Bartłomiej Łobocki (Lionbridge)",
+                    "Bartłomiej Słodkowski (Lionbridge)",
+                    "Bartłomiej Żukowski (Lionbridge)",
+                    "Błażej Rajewski (Lionbridge)",
+                    "Cezary Chobot (Lionbridge)",
+                    "Daniel Bojar (Lionbridge)",
+                    "Daniel Kuchciński (Lionbridge)",
+                    "Daniel Moczydłowski (Lionbridge)",
+                    "Daniel Niewiadomski (Lionbridge)",
+                    "Daria Gajowniczek (Lionbridge)",
+                    "Dawid Dudasz (Lionbridge)",
+                    "Dominik Wiśniowski (Lionbridge)",
+                    "Eliza Duda (Lionbridge)",
+                    "Eugeniusz Kosieradzki (Lionbridge)",
+                    "Filip Sobczak (Lionbridge)",
+                    "Gabriel Gałuszka (Lionbridge)",
+                    "Grzegorz Irek (Lionbridge)",
+                    "Grzegorz Wilkołek (Lionbridge)",
+                    "Grzegorz Ziółek (Lionbridge)",
+                    "Ignacy Kukliński (Lionbridge)",
+                    "Jakub Cymbalista (Lionbridge)",
+                    "Jakub Czerwiński (Lionbridge)",
+                    "Jakub Górnicki (Lionbridge)",
+                    "Jakub Ołdak (Lionbridge)",
+                    "Jakub Opalinski (Lionbridge)",
+                    "Jakub Rosłoński (Lionbridge)",
+                    "Jakub Suchorab (Lionbridge)",
+                    "Jakub Zdzieborski (Lionbridge)",
+                    "Jakub Zgajewski (Lionbridge)",
+                    "Jan Tworkowski (Lionbridge)",
+                    "Joanna Jabłonska (Lionbridge)",
+                    "Justyna Gorzkowska (Lionbridge)",
+                    "Kacper Bujakowski (Lionbridge)",
+                    "Kacper Kobyliński (Lionbridge)",
+                    "Kacper Senkowicz (Lionbridge)",
+                    "Kamil Konarski (Lionbridge)",
+                    "Kamil Stopa (Lionbridge)",
+                    "Karol Frączek (Lionbridge)",
+                    "Karol Mikusek (Lionbridge)",
+                    "Karol Samek (Lionbridge)",
+                    "Katarzyna Smektalska (Lionbridge)",
+                    "Konrad Czaplewski (Lionbridge)",
+                    "Konrad Jówko (Lionbridge)",
+                    "Krzysztof Górski (Lionbridge)",
+                    "Krzysztof Jeżak (Lionbridge)",
+                    "Krzysztof Uściłowski (Lionbridge)",
+                    "Krzysztof Wiśniewski (Lionbridge)",
+                    "Luisa Cordero-Polańska",
+                    "Łukasz Marek (Lionbridge)",
+                    "Łukasz Mętrak (Lionbridge)",
+                    "Łukasz Michalak (Lionbridge)",
+                    "Maciej Piórnik (Lionbridge)",
+                    "Maciej Ryznar (Lionbridge)",
+                    "Maciej Siemieniec (Lionbridge)",
+                    "Magdalena Marek (Lionbridge)",
+                    "Magdalena Wardak (Lionbridge)",
+                    "Maksymilian Wolf (Lionbridge)",
+                    "Malwina Zacharek (Lionbridge)",
+                    "Marcin Cudny (Lionbridge)",
+                    "Marcin Klimek (Lionbridge)",
+                    "Marcin Krysiak (Lionbridge)",
+                    "Marcin Kusznieruk (Lionbridge)",
+                    "Marcin Morel (Lionbridge)",
+                    "Marcin Mycka (Lionbridge)",
+                    "Marcin Szałek (Lionbridge)",
+                    "Marcin Szydło (Lionbridge)",
+                    "Mateusz Miksa (Lionbridge)",
+                    "Mateusz Świecki (Lionbridge)",
+                    "Melchior Lewandowski-Wołosz (Lionbridge)",
+                    "Michał Juszczyk (Lionbridge)",
+                    "Michał Nowak (Lionbridge)",
+                    "Mikołaj Gruźliński (Lionbridge)",
+                    "Miłosz Kahlan (Lionbridge)",
+                    "Natalia Niedziela (Lionbridge)",
+                    "Patryk-Piotr Rosiński (Lionbridge)",
+                    "Paulina Siewierska (Lionbridge)",
+                    "Paweł Białczak (Lionbridge)",
+                    "Paweł Gos (Lionbridge)",
+                    "Paweł Kaleta (Lionbridge)",
+                    "Piotr Burkowski (Lionbridge)",
+                    "Piotr Gałecki (Lionbridge)",
+                    "Piotr Gruszczyński (Lionbridge)",
+                    "Piotr Łatyński (Lionbridge)",
+                    "Piotr Szafran (Lionbridge)",
+                    "Piotr Walasik (Lionbridge)",
+                    "Piotr Witkowski (Lionbridge)",
+                    "Rafał Brzostowski (Lionbridge)",
+                    "Rafał Pruszkowski (Lionbridge)",
+                    "Robert Jordanek (Lionbridge)",
+                    "Robert Szadkowski (Lionbridge)",
+                    "Robert Wypasek (Lionbridge)",
+                    "Roman Zając (Lionbridge)",
+                    "Szymon Późniak (Lionbridge)",
+                    "Tolly Kulczycki (Lionbridge)",
+                    "Tomasz Selwat (Lionbridge)",
+                    "Weronika Szajnfeld (Lionbridge)",
+                    "Wojciech Olszewski (Lionbridge)",
+                    "Wojciech Żukowski (Lionbridge)"
+                ]
+            },
+            {
+                "title": "合规测试助理（Compliance Test Associates）",
+                "names": [
+                    "Adam Czajkowski (Lionbridge)",
+                    "Arkadiusz Grzesiński (Lionbridge)",
+                    "Barbara Rutkowska (Lionbridge)",
+                    "Cezary Romecki (Lionbridge)",
+                    "Jakub Malinowski (Lionbridge)",
+                    "Kaja Faber (Lionbridge)",
+                    "Maciej Ginter (Lionbridge)",
+                    "Marcin Kubicki (Lionbridge)",
+                    "Marcin Paszkiewicz (Lionbridge)",
+                    "Michał Tomaszewski (Lionbridge)",
+                    "Oskar Żurawski (Lionbridge)",
+                    "Sebastian Michalski (Lionbridge)",
+                    "Stanisław Świderski (Lionbridge)",
+                    "Sviatoslav Porubanskyi (Lionbridge)"
+                ]
+            },
+            {
+                "title": "特别感谢（Special Thanks）",
+                "names": [
+                    "Dariusz Sokołowski (Lionbridge)",
+                    "Evan Wright (Lionbridge)",
+                    "Matt Whiting (Lionbridge)",
+                    "Michael Friend (Lionbridge)",
+                    "Szymon Walicki (Lionbridge)",
+                    "Tomasz Pucyk (Lionbridge)",
+                    "Tugdual Delisle (Lionbridge)"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "质量 - 英国团队（Quality - UK Team）",
+        "titles": [
+            {
+                "title": "测试经理（Test Manager）",
+                "names": [
+                    "Richard H. Jones (Lionbridge)"
+                ]
+            },
+            {
+                "title": "合规测试工程师（Compliance Test Engineer）",
+                "names": [
+                    "Lee-Roy Dunn (Lionbridge)",
+                    "Nick Dorsett (Lionbridge)"
+                ]
+            },
+            {
+                "title": "数据工程（Data Engineering）",
+                "names": [
+                    "Patrick Fraioli"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "开发合作伙伴：BBI（Development Partner: BBI）",
+        "titles": [
+            {
+                "title": "程序员（Programmer）",
+                "names": [
+                    "Curtis Hodgins",
+                    "Devon Plourde",
+                    "Michelle Rocha",
+                    "Stevie Giovanni"
+                ]
+            },
+            {
+                "title": "助理程序员（Associate Programmer）",
+                "names": [
+                    "Jacky Cai"
+                ]
+            },
+            {
+                "title": "用户界面艺术家（UI Artist）",
+                "names": [
+                    "Richelle Brunt"
+                ]
+            },
+            {
+                "title": "用户体验设计师（UX Designer）",
+                "names": [
+                    "Sam Flores"
+                ]
+            },
+            {
+                "title": "质量分析师（QA Analyst）",
+                "names": [
+                    "Jamie Cheung",
+                    "Paul Pera"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "开发合作伙伴：Disbelief（Development Partner: Disbelief）",
+        "titles": [
+            {
+                "title": "总裁（President）",
+                "names": [
+                    "Steve Ellmore"
+                ]
+            },
+            {
+                "title": "首席技术官（CTO）",
+                "names": [
+                    "Steve Anichini"
+                ]
+            },
+            {
+                "title": "高级程序员（Senior Programmer）",
+                "names": [
+                    "Tim Hagberg"
+                ]
+            },
+            {
+                "title": "程序员（Programmer）",
+                "names": [
+                    "Eric Nguyen"
+                ]
+            },
+            {
+                "title": "制片人（Producer）",
+                "names": [
+                    "Grue Robinson"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "开发合作伙伴：Skybox（Development Partner: Skybox）",
+        "titles": [
+            {
+                "title": "",
+                "names": [
+                    "Adrian Smith",
+                    "Alexandra Kabak",
+                    "Amy Zhao",
+                    "Anthony Wong",
+                    "Benny Wang",
+                    "Carsten Hooker",
+                    "Casey White",
+                    "Chander Siddarth",
+                    "Cody Clattenburg",
+                    "Colin Basnett",
+                    "Cyro Paulino da Costa",
+                    "Daniel Shim",
+                    "David Getley",
+                    "Derek MacNeil",
+                    "Dylan Rueter",
+                    "Eser Kokturk",
+                    "Evgeny Kuznetsov",
+                    "Faith Chow",
+                    "Franka Mostert",
+                    "Gary Texmo",
+                    "Glen Conolly",
+                    "Gustav Louw",
+                    "Hayden Hur",
+                    "Ian Wang",
+                    "Ilya Solnyshkin",
+                    "Isaac Calon",
+                    "Ivan Yemelianov",
+                    "Jacob Jensen",
+                    "Jaegar Sarauer",
+                    "Jagger Nast",
+                    "Jai Kristjan",
+                    "Jake Roman-Barnes",
+                    "Jason Allen",
+                    "Jeffrey Chou",
+                    "Jeffrey Yamasaki",
+                    "Jennifer Barron",
+                    "Jessica Muniz",
+                    "Jiazhi Chang",
+                    "John Ferguson",
+                    "Jon Head",
+                    "Jonathan Yim",
+                    "Jordan Lacey",
+                    "Joseph Cameron",
+                    "Josue Pacheco",
+                    "Justin Tim",
+                    "Kyle Roblin",
+                    "Leo Hewitt",
+                    "Leonardo Stark",
+                    "Madeeha Ahmed",
+                    "Matheus Depra Gudergues",
+                    "Max Fanning",
+                    "Michel Morin",
+                    "Mingzhuo Zhang",
+                    "Mitch Filmer",
+                    "Nathan Lacey",
+                    "Oliver Cannon",
+                    "Orhun Erkilic",
+                    "Pedro Kauati",
+                    "Reynald Brassard",
+                    "Richard Hawkes",
+                    "Richard Walker",
+                    "Rick Huang",
+                    "Shaun Foley",
+                    "Shreyas Babu",
+                    "Shyang Kong",
+                    "Sim Sahin",
+                    "Stefan Sarnev",
+                    "Steven Silvester",
+                    "Thiago Braga",
+                    "Thomas Le Gerroue-Drevillon",
+                    "Tim Bruecker",
+                    "Todd Saharchuk",
+                    "Ty Lauriente",
+                    "Tyler Da Costa",
+                    "Vassil Anguelov",
+                    "Vicky Huang",
+                    "William Sherif",
+                    "Yaw Obiri-Yeboah",
+                    "Younggi Kim",
+                    "Zachary Campbell"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "开发合作伙伴：Red Lens Games（Development Partner: Red Lens Games）",
+        "titles": [
+            {
+                "title": "总裁（President）",
+                "names": [
+                    "Jared Noftle"
+                ]
+            },
+            {
+                "title": "制片人（Producer）",
+                "names": [
+                    "Nova Barlow"
+                ]
+            },
+            {
+                "title": "工程总监（Engineering Director）",
+                "names": [
+                    "Kyle Walsh"
+                ]
+            },
+            {
+                "title": "首席项目经理（Lead Project Manager）",
+                "names": [
+                    "Allie Murdock"
+                ]
+            },
+            {
+                "title": "开发负责人（Dev Lead）",
+                "names": [
+                    "Arend Danielek",
+                    "Steve Chiavelli"
+                ]
+            },
+            {
+                "title": "技术负责人（Tech Lead）",
+                "names": [
+                    "Nathan Carlson",
+                    "Ryan Edgemon"
+                ]
+            },
+            {
+                "title": "软件工程师（Software Engineers）",
+                "names": [
+                    "Alan Nelson",
+                    "Alex Green",
+                    "Andre Tremblay",
+                    "Dane Curbow",
+                    "Grant Wynn",
+                    "Jonathan Liu",
+                    "Kelby Lawson",
+                    "Tim Royal",
+                    "Tyler Perry",
+                    "Zach Bowman",
+                    "Zeke Lasater"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "开发合作伙伴：Virtuosity（Development Partner: Virtuosity）",
+        "titles": [
+            {
+                "title": "游戏开发者（Game Developers）",
+                "names": [
+                    "Aishwarya Jayabal (Virtuosity)",
+                    "Ganesh Sethy (Virtuosity)",
+                    "Janani Senrayaperumal (Virtuosity)",
+                    "Maha Srinivasan (Virtuosity)",
+                    "Nandha Arulanandam (Virtuosity)",
+                    "Nazia Nazia (Virtuosity)",
+                    "Packiyanath Sivathanu (Virtuosity)",
+                    "Prabhu Venkatraman Iyer (Virtuosity)",
+                    "Shagun Sharma Tamta (Virtuosity)",
+                    "Shanmugam Sanjay (Virtuosity)",
+                    "Sheena Mathew (Virtuosity)",
+                    "Sripriya Gunasekaran (Virtuosity)",
+                    "Sriram Sreenivasan (Virtuosity)",
+                    "Sumit Kumar Suman (Virtuosity)",
+                    "Swati S Thakar (Virtuosity)",
+                    "Vivek Kumar (Virtuosity)"
+                ]
+            },
+            {
+                "title": "制片人（Producers）",
+                "names": [
+                    "Chokkalingam Ramu Kuppaswamy (Virtuosity)"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "Mojang校友（Mojang Alumni）",
+        "titles": [
+            {
+                "title": "我的世界的原始创造者（Original Creator of Minecraft）",
+                "names": [
+                    "Markus Persson"
+                ]
+            },
+            {
+                "title": "我的世界负责人（Head of Minecraft）",
+                "names": [
+                    "Matt Booty"
+                ]
+            },
+            {
+                "title": "我的世界地图负责人（Head of Minecraft Atlas）",
+                "names": [
+                    "Deirdre Quarnstrom"
+                ]
+            },
+            {
+                "title": "首席执行官（Chief Executive Officer）",
+                "names": [
+                    "Carl Manneh"
+                ]
+            },
+            {
+                "title": "首席财务官（Chief Finance Officer）",
+                "names": [
+                    "Karin Severinson"
+                ]
+            },
+            {
+                "title": "首席产品官（Chief Product Officer）",
+                "names": [
+                    "Olof Carlson Sandvik"
+                ]
+            },
+            {
+                "title": "项目总监（Project Director）",
+                "names": [
+                    "Jakob Porsér"
+                ]
+            },
+            {
+                "title": "制作总监（Production Director）",
+                "names": [
+                    "Daniel Kaplan"
+                ]
+            },
+            {
+                "title": "游戏负责人（Head of Games）",
+                "names": [
+                    "Patrick Liu"
+                ]
+            },
+            {
+                "title": "游戏总监（Game Director）",
+                "names": [
+                    "Henrik Pettersson"
+                ]
+            },
+            {
+                "title": "叙事设计（Narrative Design）",
+                "names": [
+                    "Max Herngren"
+                ]
+            },
+            {
+                "title": "首席技术官（Chief Technology Officer）",
+                "names": [
+                    "Rikard Herlitz"
+                ]
+            },
+            {
+                "title": "游戏技术总监（Technical Director Games）",
+                "names": [
+                    "Jason Major",
+                    "Kristoffer Jelbring"
+                ]
+            },
+            {
+                "title": "游戏设计师（Game Designers）",
+                "names": [
+                    "Miko Charbonneau",
+                    "Brandon Franklin (Insigt Global, Inc)",
+                    "Colten Murphy (TEKsystems, Inc)",
+                    "Jared Greiner",
+                    "Jesse A Hibbs (TEKsystems, Inc)",
+                    "Lauren E. Careccia",
+                    "Melissa Andrews (Insight Global, Inc)",
+                    "Pradnesh Patil"
+                ]
+            },
+            {
+                "title": "首席游戏开发者（Lead Game Developers）",
+                "names": [
+                    "Niklas Börestam",
+                    "Piotr Kundu"
+                ]
+            },
+            {
+                "title": "游戏开发者（Game Developers）",
+                "names": [
+                    "Alexander Kandalaft (Insight Global, Inc)",
+                    "Andrew Griffin (Insight Global, Inc)",
+                    "Anton Arbring",
+                    "Aravindan Aarumugam (Virtuosity)",
+                    "Benjamin Arnold (Insight Global, Inc)",
+                    "Campbell Tran",
+                    "Cezary Tomczak",
+                    "Chris Barrett (Apex Systems, Inc)",
+                    "Christian Westman",
+                    "Clayton Vaught",
+                    "Cullen Waters",
+                    "Daniel Feldt",
+                    "Daniel Frisk",
+                    "Daniel Wustenhoff",
+                    "Emily Rizzo (Insight Global, Inc)",
+                    "Irina Koulinitch",
+                    "Isaac de la Vega",
+                    "Jagannathan Mannu (Virtuosity)",
+                    "Jakob Horndahl",
+                    "Jakob Pogulis",
+                    "Jeff 'Dextor' Blazier",
+                    "Jeffrey Kumley (Insight Global, Inc)",
+                    "Joachim Larsson",
+                    "Johan Bernhardsson",
+                    "John Haynes",
+                    "Jonas Bergström",
+                    "Jonas Eriksson",
+                    "Josh Letellier",
+                    "Joshua B Davis",
+                    "Joshua Letellier",
+                    "Luis A Angel Mex",
+                    "Magnus Bentling",
+                    "Maria Lemón",
+                    "Markus Arvidsson",
+                    "Michael Klopfenstein (Insight Global, Inc)",
+                    "Michael 'Mikaus' Whiteley",
+                    "Nathan Gilbert",
+                    "Patrick O'Leary",
+                    "Rakshith Murthy (Virtuosity)",
+                    "Rui Ma",
+                    "Rui Xie (Insight Global, Inc)",
+                    "Ryan Holtz",
+                    "Sandra Bornemark",
+                    "Sina Tamanna",
+                    "Spencer Peterson (Insight Global, Inc)",
+                    "Subramani Ramanathan (Virtuosity)",
+                    "Sumith Kumar (Virtuosity)",
+                    "Thomas Guimbretiére",
+                    "Tobias Möllstam",
+                    "Tomas Alaeus",
+                    "Tomas Guimbretière",
+                    "Uma Senthil Raj (Virtuosity)",
+                    "Vignesh Masilamani (Virtuosity)"
+                ]
+            },
+            {
+                "title": "首席用户界面开发者（Lead UI Developers）",
+                "names": [
+                    "Sebasian Hindefeldt"
+                ]
+            },
+            {
+                "title": "用户界面开发者（UI Developers）",
+                "names": [
+                    "Albin Odervall",
+                    "Anna Päärni",
+                    "Dario Vodopivec",
+                    "Emelie Sidesiö",
+                    "Emil Hedemalm",
+                    "Kirill Mikhel",
+                    "Michael Novén",
+                    "Mohamed Fouad Saga"
+                ]
+            },
+            {
+                "title": "附加编程（Additional Programming）",
+                "names": [
+                    "Elliot 'Hippoplatimus' Segal",
+                    "Paul Spooner",
+                    "Ryan 'Scaevolus' Hitchman"
+                ]
+            },
+            {
+                "title": "启动器（Launcher）",
+                "names": [
+                    "Anders Rosén",
+                    "Carl Westin",
+                    "David Zevallos"
+                ]
+            },
+            {
+                "title": "架构师（Architects）",
+                "names": [
+                    "Michael Seydl",
+                    "Mike Frost",
+                    "Tommaso Checchi"
+                ]
+            },
+            {
+                "title": "首席基岩软件开发者（Lead Bedrock Software Developers）",
+                "names": [
+                    "Aaron Heysse",
+                    "Adrian LaVallee",
+                    "Sebastian Hindefelt",
+                    "Timothy J Schutz"
+                ]
+            },
+            {
+                "title": "软件开发者（Software Developers）",
+                "names": [
+                    "Alex Wouters (Insight Global, Inc)",
+                    "Arend Danielek (TEKsystems, Inc)",
+                    "Coseo Frerichs (Insight Global, Inc)",
+                    "Dave Stevens",
+                    "David 'Lion' Kimbro (Insight Global, Inc)",
+                    "Elijah J Emerson",
+                    "Jeffrey J Jou (Insight Global, Inc)",
+                    "John Estess (Randstad)",
+                    "Jonathan M Ortiz",
+                    "Jorge Antonio Jimenez (Design Laboratory, Inc)",
+                    "Karim A Luccin",
+                    "Lisa Sturm",
+                    "Mark Rowland (Collabera)",
+                    "Matthew Guze (WaferWire Cloud Technologies)",
+                    "Maxwell Orth (Insight Global, Inc)",
+                    "Oskar Carlbaum",
+                    "Rob Austin",
+                    "Robert Di Battista (Insight Global, Inc)",
+                    "Semih Energin",
+                    "Steve Trigger (Insight Global, Inc)",
+                    "Tanner Pearson (Insight Global, Inc)",
+                    "Taylor M Riviera",
+                    "Zack Moxley (Insight Global, Inc)"
+                ]
+            },
+            {
+                "title": "领域开发者（Realms Developers）",
+                "names": [
+                    "Alexander Johansson",
+                    "Amir Moulavi",
+                    "Arockia Stanly (Virtuosity)",
+                    "Barani Dharan (Virtuosity)",
+                    "David Marby",
+                    "Erik Bylund",
+                    "Johnny Sjöö",
+                    "Magnus Jäderberg",
+                    "Mats Henricson",
+                    "Philip Vieira"
+                ]
+            },
+            {
+                "title": "启动器开发者（Launcher Developers）",
+                "names": [
+                    "Andrew Hewitson",
+                    "Linus Cumselius",
+                    "Marc Neander",
+                    "Martin Hesselborn",
+                    "Michael Malmqvist",
+                    "Mikael Malmqvist"
+                ]     
+            },
+            {
+                "title": "首席系统工程师（Lead System Engineers）",
+                "names": [
+                    "Tom Miles"
+                         ]
+            },
+            
+            {
+                "title": "系统工程师（System Engineers）",
+                "names": [
+                    "Hazen Miller (Insight Global, Inc)",
+                    "Louis A Castaneda (Insight Global, Inc)",
+                    "Geof Sawaya (Collabera)"
+                         ]
+            },
+            {
+                "title": "服务软件工程师（Service Software Engineers）",
+                "names": [
+                    "Anders Martini",
+                    "Don S Frazier II",
+                    "Filip Hedenskog",
+                    "Guillaume Le Chenadec",
+                    "Haley Eisenshtadt",
+                    "Joakim Ejenstam",
+                    "Nathan Sosnovske",
+                    "Norman Skinner (Insight Global, Inc)",
+                    "Stacy J Chen"
+                         ]
+            },
+            {
+                "title": "软件工程师（Software Engineers）",
+                "names": [
+                    "Evelyn Collier (Insight Global)",
+                    "Michael Andersson",
+                    "Robyn R To"
+                         ] 
+            },
+            {
+                "title": "工程经理（Engineering Manager）",
+                "names": [
+                    "Wenlan Yang"
+                         ]
+            },
+                    {
+        "title": "系统工程师（System Engineers）",
+        "names": [
+        "Robert Thresher (Collabera)"
+        ]
+        },
+        {
+        "title": "系统开发者（System Developers）",
+        "names": [
+        "Christoffer Hammarström",
+        "Dodge Lafnitzegger (Insight Global, Inc)",
+        "Leonard Gram",
+        "Martin Odhelius"
+        ]
+        },
+        {
+        "title": "艺术总监（Art Directors）",
+        "names": [
+        "Brad Shuber",
+        "Logan Lubera",
+        "Ola Lanteli",
+        "Wiktor Persson"
+        ]
+        },
+        {
+        "title": "艺术负责人（Art Lead）",
+        "names": [
+        "Sarah Kisor"
+        ]
+        },
+        {
+        "title": "艺术家（Artists）",
+        "names": [
+        "Erin Caswell (eXcell, a division of CompuCom)",
+        "Lilei Yu (Collabera)"
+        ]
+        },
+        {
+        "title": "3D/VFX（3D/VFX）",
+        "names": [
+        "Elin Ölund Forsling",
+        "Jakob Gavelli",
+        "Marco Vale"
+        ]
+        },
+        {
+        "title": "首席技术艺术家（Lead Technical Artist）",
+        "names": [
+        "Lisa Hazen"
+        ]
+        },
+        {
+        "title": "技术艺术家（Technical Artist）",
+        "names": [
+        "Dylan Piepenbrok"
+        ]
+        },
+        {
+        "title": "艺术家（Artists）",
+        "names": [
+        "Amanda Cook (Harvey Nash)",
+        "Bart Kaufman (Randstad)",
+        "Branden Brushett (Aquent LLC)",
+        "Jules Norcross (Aquent LLC)",
+        "Kelly Greene (CompuCom Systems, Inc)",
+        "Kristen Malone (Randstad)",
+        "Michael R Fiedler (Insight Global, Inc)",
+        "Miki Bishop (Randstad)",
+        "Patrick A Rodes (Insight Global, Inc)"
+        ]
+        },
+        {
+        "title": "平面艺术家（Graphic Artists）",
+        "names": [
+        "Jerica Harada (TEKsystems, Inc)",
+        "Kristoffer Zetterstrand",
+        "Poi Poi Chen"
+        ]
+        },
+        {
+        "title": "首席平面设计师（Lead Graphic Designers）",
+        "names": [
+        "Christine Gutierrez"
+        ]
+        },
+        {
+        "title": "附加图形（Additional Graphics）",
+        "names": [
+        "Jonatan Pöljö",
+        "Mariana Graham Ramirez"
+        ]
+        },
+        {
+        "title": "动态图形设计师（Motion Graphics Designer）",
+        "names": [
+        "Gabe Philbin (Randstad)"
+        ]
+        },
+        {
+        "title": "音效设计师（Sound Designers）",
+        "names": [
+        "Kevin Martinez",
+        "Shauny Jang (Insight Global, Inc)"
+        ]
+        },
+        {
+        "title": "执行制片人（Executive Producer）",
+        "names": [
+        "Erin Krell"
+        ]
+        },
+        {
+        "title": "制片人（Producers）",
+        "names": [
+        "Alen Voljevica",
+        "Anna Holdosi-Simon",
+        "Anthony Hanses (Insight Global, Inc)",
+        "Antonina Y Khazova",
+        "Åsa Skogström",
+        "Austin Maestre",
+        "Carina Pettersson",
+        "Chris Casanova",
+        "Dani Flores (Insight Global, Inc)",
+        "Dayana Sharshukova (Aquent LLC)",
+        "Decker Geddes (Insight Global, Inc)",
+        "Dejan Dimic",
+        "Elizabeth Batson (Insight Global, Inc)",
+        "Emma Erixson",
+        "Jason Rice",
+        "Jennifer Lee (Insight Global, Inc)",
+        "Johannes Fridd",
+        "Juan Gril",
+        "Justin Woods",
+        "Justine Loong",
+        "Loudon St Hill (Insight Global, Inc)",
+        "Marcus Rundström",
+        "Matt Rodgers (eXcell, a division of CompuCom)",
+        "Michael Welch (Insight Global, Inc)",
+        "Moira Ingeltun",
+        "Nick Severson",
+        "Robin Linder",
+        "Sara Lidberg",
+        "Sofia Orrheim",
+        "Thomas Feng",
+        "Trevor McCann (Yoh Services LLC)",
+        "William C Meyer (Pivotal Consulting LLC)",
+        "Yesernia Cisneros"
+        ]
+        },
+        {
+        "title": "组织教练（Organizational Coaches）",
+        "names": [
+        "Marie Stålkrantz"
+        ]
+        },
+        {
+        "title": "助理制片人（Assistant Producer）",
+        "names": [
+        "Warren Loo"
+        ]
+        },
+        {
+        "title": "发布经理（Release Manager）",
+        "names": [
+        "Brogan Irwin (Virtuosity)",
+        "Dustin Wood (Design Laboratory, Inc)",
+        "Kyle Rogers (Randstad)"
+        ]
+        },
+        {
+        "title": "商品艺术总监（Merchandise Art Director）",
+        "names": [
+        "Alexis Holmqvist"
+        ]
+        },
+        {
+        "title": "技术写作（Technical Writer）",
+        "names": [
+        "Jeff Kim (Insight Global, Inc)",
+        "Nate Mackie (TEKsystems, Inc)"
+        ]
+        },
+        {
+        "title": "产品设计师（Product Designer）",
+        "names": [
+        "Jennifer Hammervald"
+        ]
+        },
+        {
+        "title": "创意传播总监（Head of Creative Communications）",
+        "names": [
+        "Thomas Wiborgh"
+        ]
+        },
+        {
+        "title": "品牌总监（Director of Brand）",
+        "names": [
+        "Jonathan Symington"
+        ]
+        },
+        {
+        "title": "创意制作负责人（Head of Creative Production）",
+        "names": [
+        "Katharina Hautz"
+        ]
+        },
+        {
+        "title": "用户体验设计总监（User Experience Design Director）",
+        "names": [
+        "Stephen Whetstine",
+        "Tobias Ahlin"
+        ]
+        },
+        {
+        "title": "用户体验设计师（User Experience Designer）",
+        "names": [
+        "Connor Tompsett (CompuCom Systems, Inc)",
+        "Lily Ekman",
+        "Oscar Nilsson"
+        ]
+        },
+        {
+        "title": "自动化支持（Automation Support）",
+        "names": [
+        "Sean Connolly (Insight Global, Inc)",
+        "Matthew Gustaff (Digital Intelligence Systems, LLC)"
+        ]
+        },
+        {
+        "title": "IT（IT）",
+        "names": [
+        "Daniel Miller (Insight Global, Inc)",
+        "Carl Johan Svärd",
+        "Dolly MacKwan",
+        "Fabian Norlin"
+        ]
+        },
+        {
+        "title": "商业管理总监（Directors of Business Management）",
+        "names": [
+        "Stephen McHugh"
+        ]
+        },
+        {
+        "title": "首席幕僚（Chief of Staff）",
+        "names": [
+        "Andrew J. Adamyk"
+        ]
+        },
+        {
+        "title": "执行商务管理员（Executive Business Administrators）",
+        "names": [
+        "Cathy Wickersham",
+        "Darla J Barrett",
+        "Judith L. Wheeler",
+        "Katy Hanson"
+        ]
+        },
+        {
+        "title": "商务管理员（Business Administrators）",
+        "names": [
+        "Shae M. Flanigan (C2S Technologies, Inc)"
+        ]
+        },
+        {
+        "title": "办公室经理（Office Managers）",
+        "names": [
+        "Alex Andersson",
+        "Charlotte Wredesjö",
+        "Jill Curran",
+        "Linn Hultman",
+        "Mikaela Prim"
+        ]
+        },
+        {
+        "title": "前台（Reception）",
+        "names": [
+        "Chaimae Truving"
+        ]
+        },
+        {
+        "title": "数据科学与分析负责人（Data Science & Analytics Lead）",
+        "names": [
+        "Warren Durrett"
+        ]
+        },
+        {
+        "title": "数据科学与分析（Data Science & Analytics）",
+        "names": [
+        "Abby Jaloway (National Business Innovations)",
+        "Brynjólfur Erlingsson",
+        "Darin LaSota (Design Laboratory, Inc)",
+        "Ethan Batson (Design Laboratory, Inc)",
+        "Gil Darves (Design Laboratory, Inc)",
+        "Jari Williams",
+        "Murali Nagarajan (Design Laboratory, Inc)",
+        "Nick Martin (Design Laboratory, Inc)",
+        "Pawan Panaganti (Design Laboratory, Inc)",
+        "Srini Viswanatham (Design Laboratory, Inc)",
+        "Tim Ross (Simplicity Consulting, Inc)",
+        "Yuvaraj Duraisamy (Design Laboratory, Inc)",
+        "Forrest Wheeler (Insight Global, Inc)"
+        ]
+        },
+        {
+        "title": "数据工程（Data Engineering）",
+        "names": [
+        "Sachin Dekate (设计实验室公司Design Laboratory, Inc*#)"
+        ]
+        },
+        {
+        "title": "商业发展总监（Directors of Business Development）",
+        "names": [
+        "Cherie D Lutz"
+        ]
+        },
+        {
+        "title": "商业规划总监（Directors of Business Planning）",
+        "names": [
+        "Adam Tratt"
+        ]
+        },
+        {
+        "title": "业务经理（Business Managers）",
+        "names": [
+        "Bill Wu",
+        "Claudine Ursino (简约咨询公司Simplicity Consulting Inc#)",
+        "Dennis Laviolette",
+        "Vanessa Dagnino (简约咨询公司Simplicity Consulting Inc#)"
+        ]
+        },
+        {
+        "title": "商业分析师（Business Analysts）",
+        "names": [
+        "Alvin M Chin (杨木集团有限责任公司Populus Group, LLC*#)",
+        "Zheng Wang (杨木集团有限责任公司Populus Group, LLC*#)"
+        ]
+        },
+        {
+        "title": "Minecraft内容协调员（Minecraft Content Coordinators）",
+        "names": [
+        "Adam Martinsson",
+        "Andreas Thomasson",
+        "Sara Lempiäinen"
+        ]
+        },
+        {
+        "title": "项目经理（Program Manager）",
+        "names": [
+        "Amber Wu (上海伟创软件Shang Hai Wei Chuang Ruan Jian)",
+        "Gregory Walls (康普科姆系统公司CompuCom Systems, Inc*#)",
+        "Liz Butowicz (蓝鹰有限责任公司Bluehawk LLC*#)",
+        "Maria Olekheyko",
+        "Mark Fredo (艾睿泰克公司Aerotek, Inc*#)",
+        "Meenoo Rami",
+        "Timothy J Ross (简易咨询公司Simplicity Consulting, Inc*#)"
+        ]
+        },
+        {
+        "title": "创意总监（Creative Director）",
+        "names": [
+        "John Hendricks"
+        ]
+        },
+        {
+        "title": "媒体总监（Media Director）",
+        "names": [
+        "Hans Abrahamsson"
+        ]
+        },
+        {
+        "title": "创意传播助理（Creative Communications Assistant）",
+        "names": [
+        "Emily Richardson"
+        ]
+        },
+        {
+        "title": "社交媒体负责人（Head of Social Media）",
+        "names": [
+        "Amelia Dale",
+        "Alice Löfgren"
+        ]
+        },
+        {
+        "title": "玩家运营负责人（Head of Player Operations）",
+        "names": [
+        "Aubrey Norris"
+        ]
+        },
+        {
+        "title": "社区经理（Community Manager）",
+        "names": [
+        "Glory Robinson (埃森哲睿仕管理顾问公司Experis*#)",
+        "Helen Zbihlyj",
+        "Nova Barlow (埃森哲睿仕管理顾问公司Experis*#)"
+        ]
+        },
+        {
+        "title": "客户支持负责人（Customer Support Lead）",
+        "names": [
+        "Mattias Victorin"
+        ]
+        },
+        {
+        "title": "客户支持（Customer Support）",
+        "names": [
+        "Amelia Lindroth Henriksson",
+        "Ana Barata Martins",
+        "Andrea Jörgensen",
+        "Andreas Andersson",
+        "Angehlica Walling",
+        "Annika Tripke-Lund",
+        "Anton Albiin",
+        "Antonia Kousathana",
+        "Carl Johnsson",
+        "Cim Borg",
+        "Dante Stjernberg",
+        "David Carlsson",
+        "David Stuart Dahlgren",
+        "Elin Frykholm",
+        "Eliza Hearsum",
+        "Ellie Ashrafi",
+        "Erik Nordberg",
+        "Fredrik Henriksson",
+        "Fredrik Sandström",
+        "Freja Fors",
+        "Henrik Davallius",
+        "Henry Shi",
+        "Isabell Ahron",
+        "Jeffrey Riendeau",
+        "Joe Liu",
+        "Jonny Hair",
+        "Kevin Vesterlund",
+        "Kyle McMurtry (泰科仕系统公司TEKsystems, Inc*#)",
+        "Mike Till",
+        "Nasim Derakhshan",
+        "Nicole Jansson",
+        "Nima Tolouifar",
+        "Patrik Södergren",
+        "Rabi Hadad",
+        "Robert Miskiewicz",
+        "Robin Cocks",
+        "Robin Thunström",
+        "Rui Ribero",
+        "Sarah Mårtensson",
+        "Theodor Colbing",
+        "Valérie Beaubien",
+        "Viktor Persson"
+        ]
+        },
+        {
+        "title": "市场营销经理（Marketing Manager）",
+        "names": [
+        "Bianca Ciotti",
+        "Delilah Liu",
+        "Didac Hormiga",
+        "Eva Stefanac",
+        "Gabi Ibarra (Simplicity Consulting, Inc)"
+        ]
+        },
+        {
+        "title": "法律（Legal）",
+        "names": [
+        "Christi Davisson"
+        ]
+        },
+        {
+        "title": "知识产权执行负责人（Intellectual Property Enforcement Lead）",
+        "names": [
+        "Mathias Andersson",
+        "Teresa Lee Rodewald"
+        ]
+        },
+        {
+        "title": "知识产权执行代理（Intellectual Property Enforcement Agents）",
+        "names": [
+        "Johan Hedlund",
+        "Marcus Forss",
+        "Matilda Åkerman",
+        "Sylvia Chen"
+        ]
+        },
+        {
+        "title": "品牌体验首席制片人（Lead Producer - Brand Experience）",
+        "names": [
+        "Karim Walldén"
+        ]
+        },
+        {
+        "title": "传播经理（Communication Manager）",
+        "names": [
+        "John Schork"
+        ]
+        },
+        {
+        "title": "Assembly Media Inc.",
+        "names": [
+        "Alli Cohen",
+        "Christian Delgado",
+        "Jessie Steinberg",
+        "Richard Chen"
+        ]
+        },
+        {
+        "title": "人力资源管理员（HR Administrator）",
+        "names": [
+        "Charlie Bjurström",
+        "Petra Stenqvist"
+        ]
+        },
+        {
+        "title": "人力资源顾问（HR Advisor）",
+        "names": [
+        "Viktoria Petersson"
+        ]
+        },
+        {
+        "title": "招聘专员（Sourcer）",
+        "names": [
+        "Sofia Andersson"
+        ]
+        },
+        {
+        "title": "高级招聘专员（Senior Recruiter）",
+        "names": [
+        "Tove Oldebäck"
+        ]
+        },
+        {
+        "title": "招聘人员（Recruiters）",
+        "names": [
+        "Aimée Narfström",
+        "Ida Utterström"
+        ]
+        },
+        {
+        "title": "创意传播编辑（Creative Communications Editor）",
+        "names": [
+        "Marsh Davies",
+        "Tom Stone"
+        ]
+        },
+        {
+        "title": "云计算工程师（Cloud Computing Engineer）",
+        "names": [
+        "Dolly Mackwan"
+        ]
+        },
+        {
+        "title": "支持团队负责人（Support Team Lead）",
+        "names": [
+        "Mattias Jacob Victorin"
+        ]
+        },
+        {
+        "title": "消费品设计师（Consumer Products Designer）",
+        "names": [
+        "Kelsey Ranallo"
+        ]
+        },
+        {
+        "title": "首席项目经理（Lead Project Manager）",
+        "names": [
+        "Vera Mirchev"
+        ]
+        },
+        {
+        "title": "网页设计（Web Design）",
+        "names": [
+        "Taylor Kasony (eXcell, a division of CompuCom)"
+        ]
+        },
+        {
+        "title": "质量经理（Quality Manager）",
+        "names": [
+        "Rob Straavaldson"
+        ]
+        },
+        {
+        "title": "开发合作伙伴：Skybox（Development Partner: Skybox）",
+        "names": [
+        "Ace Cheung",
+        "Alex MacKay",
+        "Alfonso Muñoz",
+        "Alina Varela",
+        "Amandeep Malhi",
+        "Arta Seify",
+        "Ashlyn Gadow",
+        "Blair Hitchens",
+        "Bren Lynne",
+        "Chris Klassen",
+        "Cole Pollock",
+        "Dave MacLean",
+        "Diana Jutras",
+        "Gabriel J. Gonzalez",
+        "Gary Shaw",
+        "Ghafur Remtulla",
+        "Graham Laverty",
+        "Jesse Taylor",
+        "Joel Stack",
+        "Jordan Pongracz",
+        "Jun Luo",
+        "Justin Moon",
+        "Keven Nguyen",
+        "Kevin Hsu",
+        "Kris Morness",
+        "Marc Faulise",
+        "Marcel Brake",
+        "Matt Klassen",
+        "Mitch Armstrong",
+        "Olivia Chung",
+        "Oscar Yang",
+        "Paul Baker",
+        "Peter Martin",
+        "Pope Kim",
+        "Prithiraj Ghosh",
+        "Rohit Moni",
+        "Sam Martens",
+        "Serge Lansiquot",
+        "Shiva Gupta",
+        "Simon Gleizes",
+        "Steven Wong",
+        "Tim Hinds",
+        "Tina Dhaliwal",
+        "Trevin Wong",
+        "Vivian Ortenzi",
+        "Yuri Fomenko",
+        "Zach Chan",
+        "Zike Wu"
+        ]
+        },
+        {
+        "title": "开发合作伙伴：BBI（Development Partner: BBI）",
+        "names": [
+        "Alex Sharp - 助理制片人（Assistant Producer）",
+        "Andrew Yuennan - 程序员（Programmer）",
+        "Anish Shenwai - 合作程序员（Co-Op Programmer）",
+        "Bhavesh Gupta - 助理程序员（Associate Programmer）",
+        "Branko Bajcetic - 合作程序员（Co-Op Programmer）",
+        "Christina Oh - 合作程序员（Co-Op Programmer）",
+        "Christopher Whitman - 程序员（Programmer）",
+        "David McKay - 助理制片人（Associate Producer）",
+        "Duarte Maia - 程序员（Programmer）",
+        "Elizabeth Pieters - 合作程序员（Co-Op Programmer）",
+        "Eric Dahl - 合作程序员（Co-Op Programmer）",
+        "Erick Tavares  - 程序员（Programmer）",
+        "Gupta Bhavesh",
+        "Hugo Burd - 合作程序员（Co-Op Programmer）",
+        "James Fairweather",
+        "Kelsey Primar - 制片人（Producer）",
+        "Kevin Yu - 合作程序员（Co-Op Programmer）",
+        "Koki Pan - 合作程序员（Co-Op Programmer）",
+        "Riley Godard - 助理程序员（Associate Programmer）",
+        "Ryan LeMesurier - 首席QA分析师（Lead QA Analyst）",
+        "Thomas Paterson - 程序员（Programmer）",
+        "Tyler Nilsson",
+        "Vidhi Shah - 设计师（Designer）",
+        "Wes Trevor - 高级QA（Senior QA）",
+        "Youhan Guan - 程序员（Programmer）"
+        ]
+        },
+        {
+        "title": "开发合作伙伴：Red Lens（Development Partner: Red Lens）",
+        "names": [
+        "Christopher Kohnert",
+        "Joshua Claeys",
+        "Ryan Davison"
+        ]
+        },
+        {
+        "title": "开发合作伙伴：Virtuosity（Development Partner: Virtuosity）",
+        "names": [
+        "Shanthi Kanchibhotla (Virtuosity)"
+        ]
+        },
+        {
+        "title": "前台（Front of House）",
+        "names": [
+        "Adam Blänning"
+        ]
+        },
+        {
+        "title": "产品负责人（Product Owner）",
+        "names": [
+        "Johannes Söderberg"
+        ]
+        },
+        {
+        "title": "技术音频开发者（Technical Audio Developer）",
+        "names": [
+        "Jonatan Crafoord"
+        ]
+        },
+        {
+        "title": "高级财务会计（Senior Financial Accountant）",
+        "names": [
+        "Natalie Levinsson"
+        ]
+        },
+        {
+        "title": "社交媒体经理（Social Media Manager）",
+        "names": [
+        "Natascha Cox"
+        ]
+        }
+        ]
+    },
+    {
+        "section": "工作室质量管理前职员（Studios Quality Alumni）",
+        "titles": [
+            {
+                "title": "质量经理（Quality Manager）",
+                "names": [
+                    "Tony Harlich"
+                ]
+            },
+            {
+                "title": "质量工程师（Quality Engineers）",
+                "names": [
+                    "Akshata Trivedi"
+                ]
+            },
+            {
+                "title": "质量数据分析及工程（Quality Data Analysis & Engineering）",
+                "names": [
+                    "Jeff MacDermot"
+                ]
+            },
+            {
+                "title": "质量分析员（Quality Analysts）",
+                "names": [
+                    "Yi Zhao (凯富集团Kforce#)"
+                ]
+            },
+            {
+                "title": "波兰团队领队（Poland - Team Leads）*",
+                "names": [
+                    "Anna Wróbel (莱博智Lionbridge)",
+                    "Kamil Bazydło (莱博智Lionbridge)",
+                    "Paweł Piekarski (莱博智Lionbridge)"
+                ]
+            },
+            {
+                "title": "美国团队 - 软件测试工程领队（US Team - Software Test Engineering Leads）*",
+                "names": [
+                    "Chris James (英赛特全球公司Insight Global, Inc*#)"
+                ]
+            },
+            {
+                "title": "美国团队 - 软件测试工程师（US Team - Software Test Engineers）*",
+                "names": [
+                    "Brendan McElroy (英赛特全球公司Insight Global, Inc*#)",
+                    "Crystal Edwards (英赛特全球公司Insight Global, Inc*#)",
+                    "Dan Parker (英赛特全球公司Insight Global, Inc*#）",
+                    "Isaac Dudley (英赛特全球公司Insight Global, Inc*#)",
+                    "John Ehresmann (专长Experis)",
+                    "Sean Colbert (专长Experis)"
+                ]
+            },
+            {
+                "title": "美国团队 - 测试专员（US Team - Test Associates）*",
+                "names": [
+                    "Brian Sears (专长Experis)"
+                ]
+            },
+            {
+                "title": "莱博智（Lionbridge）#",
+                "names": [
+                    "Adam Prażmo (莱博智Lionbridge)",
+                    "Adam Ronowski (莱博智Lionbridge)",
+                    "Adrianna Zalewska (莱博智Lionbridge)",
+                    "Agata Bidelska (莱博智Lionbridge)",
+                    "Andrzej Wojciechowski (莱博智Lionbridge)",
+                    "Bartłomiej Dziurżyński (莱博智Lionbridge)",
+                    "Bartłomiej Mareczko (莱博智Lionbridge)",
+                    "Bartosz Szklarzyński (莱博智Lionbridge)",
+                    "Cezary Kociński (莱博智Lionbridge)",
+                    "Damian Golik (莱博智Lionbridge)",
+                    "Daniel Wystyrk (莱博智Lionbridge)",
+                    "Emmanuelle Rodrigues Nunes (莱博智Lionbridge)",
+                    "Eva Horvath (莱博智Lionbridge)",
+                    "Filip Gwarda (莱博智Lionbridge)",
+                    "Filip Muchin (莱博智Lionbridge)",
+                    "Jacek Petela (莱博智Lionbridge)",
+                    "Jan Gąsiorowski (莱博智Lionbridge)",
+                    "Jan Prejs (莱博智Lionbridge)",
+                    "Jan Zozman (莱博智Lionbridge)",
+                    "Kacper Krupa (莱博智Lionbridge)",
+                    "Kamil Zakrzewski (莱博智Lionbridge)",
+                    "Karol Kotowicz (莱博智Lionbridge)",
+                    "Karol Sobotka (莱博智Lionbridge)",
+                    "Karolina Otłowska (莱博智Lionbridge)",
+                    "Katarzyna Jaworska (莱博智Lionbridge)",
+                    "Krzysztof Połomski (莱博智Lionbridge)",
+                    "Łukasz Sajnóg (莱博智Lionbridge)",
+                    "Łukasz Walczyński (莱博智Lionbridge)",
+                    "Maciej Brzeziński (莱博智Lionbridge)",
+                    "Maciej Kienig (莱博智Lionbridge)",
+                    "Maksymilian Kałucki (莱博智Lionbridge)",
+                    "Małgorzata Janiszewska (莱博智Lionbridge)",
+                    "Marcin Papadopoulos-Gajda (莱博智Lionbridge)",
+                    "Marco Paparella (莱博智Lionbridge)",
+                    "Marek Urbański (莱博智Lionbridge)",
+                    "Maria Wypych (莱博智Lionbridge)",
+                    "Mateusz Kaliszewski (莱博智Lionbridge)",
+                    "Mateusz Majewski (莱博智Lionbridge)",
+                    "Mateusz Miturski (莱博智Lionbridge)",
+                    "Mateusz Tran Van (莱博智Lionbridge)",
+                    "Michał Antosiak (莱博智Lionbridge)",
+                    "Michał Młynek (莱博智Lionbridge)",
+                    "Michał Woś (莱博智Lionbridge)",
+                    "Monika Elandt (莱博智Lionbridge)",
+                    "Nijat Aghamali (莱博智Lionbridge)",
+                    "Paweł Chruszczewski (莱博智Lionbridge)",
+                    "Paweł Kumanowski (莱博智Lionbridge)",
+                    "Paweł Neścior (莱博智Lionbridge)",
+                    "Piotr Biernacki (莱博智Lionbridge)",
+                    "Piotr Gryczan (莱博智Lionbridge)",
+                    "Piotr Kolendo (莱博智Lionbridge)",
+                    "Piotr Łowin (莱博智Lionbridge)",
+                    "Piotr Słomka (莱博智Lionbridge)",
+                    "Piotr Zieliński (莱博智Lionbridge)",
+                    "Przemysław Goch (莱博智Lionbridge)",
+                    "Przemysław Malinowski (莱博智Lionbridge)",
+                    "Przemysław Wróbel (莱博智Lionbridge)",
+                    "Rafal Pruszkowski (莱博智Lionbridge)",
+                    "Rajkumar Kulandaivelu (莱博智Lionbridge)",
+                    "Ryszard Kowalczyk (莱博智Lionbridge)",
+                    "Sandra Meister (莱博智Lionbridge)",
+                    "Šimon Kravár (莱博智Lionbridge)",
+                    "Stanisław Dmowski (莱博智Lionbridge)",
+                    "Stanisław Grabowsk (莱博智Lionbridge)",
+                    "Stanisław Grabowski (莱博智Lionbridge)",
+                    "Szymon Mazurek (莱博智Lionbridge)",
+                    "Szymon Okoń (莱博智Lionbridge)",
+                    "Tomasz Mirkiewicz (莱博智Lionbridge)",
+                    "Tomasz Orlecki (莱博智Lionbridge)",
+                    "Tomasz Sporczyk (莱博智Lionbridge)",
+                    "Tomasz Zdrzalik (莱博智Lionbridge)",
+                    "Wojciech Komada (莱博智Lionbridge)",
+                    "Wojciech Nieckarz 莱博智(Lionbridge)"
+                ]
+            }
+        ]
+    },
+    { 
+    "section": "翻译信息（Translate information)",
+    "titles": [
+      {
+        "title": "翻译来源(Translation source)",
+        "names": ["Minecraft Wiki", "deepseek"]
+      },
+      {
+        "title": "翻译注释（Translate annotations）",
+        "names": [
+          "带有*标志为未出现于Minecraft Wiki中的翻译信息，使用deepseek翻译",
+          "(The translation information marked with * has not appeared on the Minecraft Wiki. Use Deepseek for translation.)",
+          "#表示为公司名称(# Represents the company name)",
+          "该资源包使用的开发人员致谢名单来源于Minecraft1.19.2版本，",
+          "与其他Minecraft版本致谢名单有所区别，据体以官方最新版为准。",
+          "(The list of developers to be thanked for the use of this resource pack is sourced from the Minecraft 1.19.2 version.",
+          "It is different from the lists of other Minecraft versions. Please refer to the official latest version for details.)",
+          "感谢使用-Thank you for using"
+        ]
+      }
+     ]
+   }
+] 
